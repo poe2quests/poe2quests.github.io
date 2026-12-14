@@ -16,8 +16,8 @@ export interface Props {
 
 const { title, description, lang, enPath, koPath, canonicalPath, ogType = 'website', jsonLd, noindex } = Astro.props;
 
-const umamiId = import.meta.env.PUBLIC_UMAMI_WEBSITE_ID;
-const umamiSrc = import.meta.env.PUBLIC_UMAMI_SRC || 'https://cloud.umami.is/script.js';
+const umamiId = import.meta.env.PUBLIC_UMAMI_WEBSITE_ID || '04f4cb0d-4c87-4eb2-8084-cca8f9b324af';
+const umamiSrc = import.meta.env.PUBLIC_UMAMI_SRC || 'https://umami.toolpings.com/script.js';
 const adsterraHeadScript = import.meta.env.PUBLIC_ADSTERRA_HEAD_SCRIPT;
 
 const homePath = lang === 'ko' ? '/kr/' : '/';
