@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@theme {
+  --color-poe-bg: #0b0a09;
+  --color-poe-surface: #141210;
+  --color-poe-surface-2: #1c1916;
+  --color-poe-border: #33291f;
+  --color-poe-border-gold: #6b5228;
+  --color-poe-gold: #d4af37;
+  --color-poe-gold-light: #f0d479;
+  --color-poe-text: #ede5d8;
+  --color-poe-muted: #9e9180;
+  --color-poe-crimson: #9b1c1c;
+  --font-display: "Cinzel", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", "Noto Sans KR", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-poe-bg);
+    color: var(--color-poe-text);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-height: 100dvh;
+    background-image:
+      radial-gradient(ellipse 80% 40% at 50% 0%, rgba(212, 175, 55, 0.07), transparent 70%),
+      radial-gradient(circle at 50% 100%, rgba(155, 28, 28, 0.05), transparent 60%);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: 0.02em;
+  }
+
+  :lang(ko) h1, :lang(ko) h2, :lang(ko) h3, :lang(ko) .font-display {
+    font-family: "Noto Sans KR", var(--font-display), sans-serif;
+    letter-spacing: -0.01em;
+  }
+}
+
+.poe-card {
+  background: linear-gradient(180deg, rgba(28, 25, 22, 0.92) 0%, rgba(18, 16, 14, 0.96) 100%);
+  border: 1px solid var(--color-poe-border);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.45);
+}
+
+.poe-card-gold {
+  background: linear-gradient(180deg, rgba(33, 28, 21, 0.95) 0%, rgba(18, 16, 14, 0.98) 100%);
+  border: 1px solid var(--color-poe-border-gold);
+  box-shadow: 0 0 24px rgba(212, 175, 55, 0.08), 0 6px 24px rgba(0, 0, 0, 0.5);
+}
+
+/* Hover micro-animations & entrance motion */
+.poe-lift {
+  transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1), border-color 180ms ease, box-shadow 180ms ease;
+}
+.poe-lift:hover {
+  transform: translateY(-2px);
+}
+
+.poe-btn {
+  transition: transform 140ms ease, background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+.poe-btn:hover {
+  transform: translateY(-1px);
+}
+.poe-btn:active {
+  transform: translateY(1px) scale(0.98);
+}
+
+@keyframes poeEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+[data-enter] {
+  animation: poeEnter 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes pulseLine {
+  0% {
+    stroke-dashoffset: 24;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.diagram-pulse {
+  stroke-dasharray: 6 6;
+  animation: pulseLine 2.4s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-enter],
+  .diagram-pulse {
+    animation: none;
+  }
+  .poe-lift:hover,
+  .poe-btn:hover,
+  .poe-btn:active {
+    transform: none;
+  }
+}
+

@@ -1,0 +1,114 @@
+---
+import '../styles/global.css';
+import SEOHead from '../components/SEOHead.astro';
+
+export interface Props {
+  title: string;
+  description: string;
+  lang: 'en' | 'ko';
+  enPath: string;
+  koPath: string;
+  canonicalPath: string;
+  ogType?: 'website' | 'article';
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
+  noindex?: boolean;
+}
+
+const { title, description, lang, enPath, koPath, canonicalPath, ogType = 'website', jsonLd, noindex } = Astro.props;
+
+const umamiId = import.meta.env.PUBLIC_UMAMI_WEBSITE_ID;
+const umamiSrc = import.meta.env.PUBLIC_UMAMI_SRC || 'https://cloud.umami.is/script.js';
+const adsterraHeadScript = import.meta.env.PUBLIC_ADSTERRA_HEAD_SCRIPT;
+
+const homePath = lang === 'ko' ? '/kr/' : '/';
+const switchLangPath = lang === 'ko' ? enPath : koPath;
+const switchLabel = lang === 'ko' ? 'English' : '한국어 (KR)';
+---
+
+<!doctype html>
+<html lang={lang} data-type="software" class="dark">
+  <head>
+    <SEOHead
+      title={title}
+      description={description}
+      lang={lang}
+      enPath={enPath}
+      koPath={koPath}
+      canonicalPath={canonicalPath}
+      ogType={ogType}
+      jsonLd={jsonLd}
+      noindex={noindex}
+    />
+    {adsterraHeadScript && (
+      <script is:inline src={adsterraHeadScript} async></script>
+    )}
+  </head>
+  <body class="flex flex-col min-h-dvh antialiased selection:bg-[#d4af37]/30 selection:text-[#f0d479]">
+    <header class="sticky top-0 z-40 border-b border-[#33291f] bg-[#0b0a09]/92 backdrop-blur-md">
+      <div class="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-3">
+        <a href={homePath} class="flex items-center gap-2.5 group">
+          <span class="flex h-8 w-8 items-center justify-center rounded border border-[#6b5228] bg-[#1a1510] text-[#d4af37] font-display text-sm font-bold shadow-inner group-hover:border-[#d4af37] transition-colors">
+            P2
+          </span>
+          <div class="flex flex-col">
+            <span class="font-display text-sm sm:text-base font-bold text-[#ede5d8] leading-tight group-hover:text-[#f0d479] transition-colors">
+              {lang === 'ko' ? 'PoE 2 1.0 퀘스트 & 비밀 도감' : 'PoE 2 1.0 Quest & Secret Atlas'}
+            </span>
+            <span class="text-[11px] text-[#9e9180] leading-tight hidden sm:block">
+              {lang === 'ko'
+                ? '숨겨진 퀘스트 아이템 · 퍼즐 · 영구 보상 체크리스트'
+                : 'Hidden Quest Items · Puzzles · Permanent Buff Checklist'}
+            </span>
+          </div>
+        </a>
+
+        <nav class="flex items-center gap-2 sm:gap-3 shrink-0">
+          <a
+            href={homePath}
+            class="whitespace-nowrap rounded px-2.5 py-1.5 text-xs sm:text-sm font-medium text-[#d4c8b8] hover:text-[#f0d479] hover:bg-[#1c1916] transition-colors"
+          >
+            {lang === 'ko' ? '체크리스트' : 'Checklist'}
+          </a>
+          <a
+            href={switchLangPath}
+            class="whitespace-nowrap inline-flex items-center gap-1.5 rounded border border-[#6b5228]/70 bg-[#1a1510] px-2.5 py-1.5 text-xs font-semibold text-[#f0d479] hover:border-[#d4af37] hover:bg-[#241d15] transition-colors"
+            hreflang={lang === 'ko' ? 'en' : 'ko'}
+          >
+            <span>{switchLabel}</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="mx-auto w-full max-w-5xl flex-1 px-4 py-6 sm:py-8">
+      <slot />
+    </main>
+
+    <footer class="mt-12 border-t border-[#33291f] bg-[#0e0c0a] py-6 text-xs text-[#9e9180]">
+      <div class="mx-auto flex max-w-5xl flex-col sm:flex-row items-start sm:items-center justify-between gap-4 px-4">
+        <div class="space-y-1">
+          <p class="text-[#c5b9a8] font-medium">
+            {lang === 'ko'
+              ? 'Path of Exile 2 (1.0) 비공식 팬 퀘스트/퍼즐 퀵 가이드'
+              : 'Unofficial Path of Exile 2 (1.0) Fan Quick-Reference Guide'}
+          </p>
+          <p>
+            {lang === 'ko'
+              ? '모든 게임 내 명칭, 아트워크 및 상표권은 Grinding Gear Games에 있습니다. 데이터 기준: PoE 2 1.0 (2026-12).'
+              : 'All in-game names and trademarks belong to Grinding Gear Games. Verified for PoE 2 1.0 (Dec 2026).'}
+          </p>
+        </div>
+        <div class="flex items-center gap-4">
+          <a href={enPath} class="hover:text-[#f0d479] transition-colors">English</a>
+          <a href={koPath} class="hover:text-[#f0d479] transition-colors">한국어</a>
+          <a href="/sitemap.xml" class="hover:text-[#f0d479] transition-colors">Sitemap</a>
+          <a href="/llms.txt" class="hover:text-[#f0d479] transition-colors">llms.txt</a>
+        </div>
+      </div>
+    </footer>
+
+    {umamiId && (
+      <script is:inline defer src={umamiSrc} data-website-id={umamiId}></script>
+    )}
+  </body>
+</html>

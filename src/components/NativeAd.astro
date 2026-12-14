@@ -1,0 +1,32 @@
+---
+export interface Props {
+  lang?: 'en' | 'ko';
+}
+
+const { lang = 'en' } = Astro.props;
+const nativeKey = import.meta.env.PUBLIC_ADSTERRA_NATIVE_KEY;
+const showSlot = Boolean(nativeKey || import.meta.env.DEV);
+---
+
+{showSlot && (
+  <aside
+    aria-label={lang === 'ko' ? '추천 콘텐츠' : 'Sponsored Content'}
+    class="mt-8 w-full min-h-[120px] rounded-lg border border-[#33291f]/80 bg-[#12100e] p-4 flex items-center justify-center"
+  >
+    {nativeKey ? (
+      <div class="w-full">
+        <script
+          is:inline
+          async
+          data-cfasync="false"
+          src={`https://pl${nativeKey}.effectivegatecpm.com/${nativeKey}/invoke.js`}
+        ></script>
+        <div id={`container-${nativeKey}`}></div>
+      </div>
+    ) : (
+      <span class="text-[11px] uppercase tracking-widest text-[#6b5f52]">
+        Adsterra Native Banner Slot (Dev Preview)
+      </span>
+    )}
+  </aside>
+)}

@@ -1,0 +1,144 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import HeroEmberCanvas from './HeroEmberCanvas.astro';
+import ProgressionMap from './ProgressionMap';
+import QuestChecklist from './QuestChecklist';
+import DecisionTools from './DecisionTools';
+import AdBanner from './AdBanner.astro';
+import NativeAd from './NativeAd.astro';
+import { GUIDES, type Lang } from '../data/guides';
+
+export interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const siteBase = (Astro.site?.toString() || 'https://poe2quests.github.io').replace(/\/$/, '');
+
+const title =
+  lang === 'ko'
+    ? 'PoE 2 1.0 퀘스트 아이템 · 숨겨진 퍼즐 · 영구 보상 체크리스트'
+    : 'PoE 2 1.0 Quest Items, Puzzles & Permanent Buffs Checklist';
+
+const description =
+  lang === 'ko'
+    ? '패스 오브 엑자일 2 1.0 캠페인 1막~6막 숨겨진 퀘스트, 피의 대야, 상어 지느러미, 3차 전직, 영혼의 우물 등 15대 핵심 공략 체크리스트.'
+    : 'Interactive Path of Exile 2 (1.0) Act 1–6 checklist for hidden quest items, Blood Basin, Shark Fin, Ancient Beacons, Well of Souls, and 3rd Ascendancy.';
+
+const canonicalPath = lang === 'ko' ? '/kr/' : '/';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: lang === 'ko' ? 'PoE 2 1.0 퀘스트 & 비밀 도감' : 'PoE 2 1.0 Quest & Secret Atlas',
+  url: `${siteBase}${canonicalPath}`,
+  inLanguage: lang === 'ko' ? 'ko-KR' : 'en-US',
+  description,
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  lang={lang}
+  enPath="/"
+  koPath="/kr/"
+  canonicalPath={canonicalPath}
+  jsonLd={jsonLd}
+>
+  <div class="space-y-10">
+    <!-- Hero Section with Atmospheric Ember Shader -->
+    <section
+      data-enter
+      class="relative overflow-hidden rounded-2xl border border-[#6b5228]/80 bg-[#12100e] px-5 py-8 sm:px-10 sm:py-12 min-h-[calc(100dvh-6rem)] flex flex-col justify-between gap-8 shadow-[0_0_40px_rgba(212,175,55,0.08)]"
+    >
+      <HeroEmberCanvas />
+
+      <div class="relative z-10 max-w-3xl space-y-6 my-auto">
+        <div class="inline-flex flex-wrap items-center gap-2 rounded-full border border-[#6b5228]/70 bg-[#1a1510]/90 px-3 py-1 text-xs font-semibold text-[#f0d479]">
+          <span>Path of Exile 2 (1.0)</span>
+          <span class="text-[#6b5228]">•</span>
+          <span>{lang === 'ko' ? '15개 검증된 퀘스트 · 6대 영구 해금' : '15 Verified Guides · 6 Permanent Unlocks'}</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl font-bold text-[#ede5d8] leading-tight">
+          {lang === 'ko'
+            ? 'PoE 2 1.0 퀘스트 아이템 & 영구 보상 인터랙티브 도감'
+            : 'PoE 2 1.0 Quest Items & Secret Puzzles Atlas'}
+        </h1>
+
+        <p class="text-sm sm:text-base text-[#c5b9a8] leading-relaxed">
+          {lang === 'ko'
+            ? '1막~6막 및 엔드게임에서 자주 막히는 숨겨진 퀘스트, 클릭 버그 해결법, 상어 지느러미 영구 스탯 선택, 3차 전직 입장권 검증까지 한 화면에서 바로 확인하고 체크하세요.'
+            : 'Track Act 1–6 hidden quest items, puzzle switches, permanent stat choices, and system unlocks. Explore the interactive chain map, test your 3rd Ascendancy key, or peek at 10-second steps.'}
+        </p>
+
+        <div class="flex flex-wrap items-center gap-3 pt-1">
+          <a
+            href="#checklist"
+            class="poe-btn inline-flex items-center gap-2 rounded-lg bg-[#d4af37] px-5 py-2.5 text-sm font-bold text-[#0b0a09] hover:bg-[#f0d479]"
+          >
+            <span>{lang === 'ko' ? '체크리스트 시작하기' : 'Open Quest Checklist'}</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+          <a
+            href="#advisors"
+            class="poe-btn inline-flex items-center gap-2 rounded-lg border border-[#6b5228] bg-[#1a1510]/90 px-4 py-2.5 text-sm font-semibold text-[#f0d479] hover:border-[#d4af37]"
+          >
+            <span>{lang === 'ko' ? '상어 지느러미 / 3차 전직 계산기' : 'Buff & Key Advisors'}</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- First-Screen Key Metrics Strip -->
+      <dl class="relative z-10 grid grid-cols-2 sm:grid-cols-4 gap-3 border-t border-[#33291f]/80 pt-6">
+        <div class="rounded-xl border border-[#33291f] bg-[#0b0a09]/75 px-3.5 py-2.5">
+          <dt class="text-[11px] text-[#9e9180]">{lang === 'ko' ? '검증된 공략' : 'Verified Guides'}</dt>
+          <dd class="mt-0.5 text-lg font-bold text-[#f0d479]">15</dd>
+        </div>
+        <div class="rounded-xl border border-[#33291f] bg-[#0b0a09]/75 px-3.5 py-2.5">
+          <dt class="text-[11px] text-[#9e9180]">{lang === 'ko' ? '영구 보상/해금' : 'Permanent Unlocks'}</dt>
+          <dd class="mt-0.5 text-lg font-bold text-emerald-300">6</dd>
+        </div>
+        <div class="rounded-xl border border-[#33291f] bg-[#0b0a09]/75 px-3.5 py-2.5">
+          <dt class="text-[11px] text-[#9e9180]">{lang === 'ko' ? '커버 범위' : 'Campaign Scope'}</dt>
+          <dd class="mt-0.5 text-lg font-bold text-[#ede5d8]">Act 1–6+</dd>
+        </div>
+        <div class="rounded-xl border border-[#33291f] bg-[#0b0a09]/75 px-3.5 py-2.5">
+          <dt class="text-[11px] text-[#9e9180]">{lang === 'ko' ? '지원 언어' : 'Languages'}</dt>
+          <dd class="mt-0.5 text-lg font-bold text-[#ede5d8]">EN / KR</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- Interactive Progression Map & Varric Chain Diagram -->
+    <ProgressionMap client:load guides={GUIDES} lang={lang} />
+
+    <!-- Interactive Checklist -->
+    <section id="checklist" class="scroll-mt-20 space-y-4">
+      <h2 class="text-xl sm:text-2xl font-bold text-[#ede5d8]">
+        {lang === 'ko' ? '1막~6막 & 엔드게임 퀘스트 체크리스트' : 'Act 1–6 & Endgame Checklist'}
+      </h2>
+      <QuestChecklist client:load guides={GUIDES} lang={lang} />
+    </section>
+
+    <AdBanner lang={lang} />
+
+    <!-- Interactive Build & Trial Advisors -->
+    <section id="advisors" class="scroll-mt-20 space-y-4">
+      <div>
+        <span class="text-[11px] font-bold uppercase tracking-widest text-[#d4af37]">
+          {lang === 'ko' ? '인터랙티브 의사결정 도구' : 'Interactive Decision Tools'}
+        </span>
+        <h2 class="text-xl sm:text-2xl font-bold text-[#ede5d8] mt-0.5">
+          {lang === 'ko'
+            ? '상어 지느러미 보상 추천 & 3차 전직 입장권 검증기'
+            : 'Shark Fin Buff Advisor & 3rd Ascendancy Key Checker'}
+        </h2>
+      </div>
+      <DecisionTools client:load lang={lang} mode="both" />
+    </section>
+
+    <NativeAd lang={lang} />
+  </div>
+</BaseLayout>

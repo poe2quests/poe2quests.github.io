@@ -1,0 +1,490 @@
+import type { GuideEntry } from './types';
+
+export const GUIDES_PART_2: GuideEntry[] = [
+  {
+    slug: 'discarded-prototype',
+    actKey: 'act6',
+    actLabelEn: 'Act 6',
+    actLabelKo: '6막 (Act 6)',
+    category: 'Side Objective',
+    permanentBuff: false,
+    skipSafe: true,
+    relatedSlugs: ['ancient-beacons', 'third-ascendancy'],
+    en: {
+      title: 'Discarded Prototype PoE 2 — Rewards & Skip Verdict',
+      shortTitle: 'Discarded Prototype',
+      metaDescription:
+        "Does Discarded Prototype in Act 6 Doryani's Dream give permanent passive points or stats in Path of Exile 2? No—it only drops normal loot and is safe to skip.",
+      zone: "Act 6 — Doryani's Dream (Lv. 61, via Corrupted Expanse)",
+      typeLabel: 'Side Rare / Optional Boss',
+      permanentBuffText: 'No (Safe to Skip)',
+      reward: 'Normal XP & regular item drops only',
+      tldr: "Discarded Prototype in Act 6 Doryani's Dream (via Corrupted Expanse) is a fixed rare-monster side objective that grants NO permanent passive points or stat buffs. Safe to skip during campaign speedruns.",
+      steps: [
+        "Enter Act 6 — Corrupted Expanse and take the transition into Doryani's Dream (Lv. 61).",
+        'If you choose to fight it, locate the Discarded Prototype rare encounter inside the zone.',
+        'Defeat it for standard experience and regular loot drops.',
+        'Speedrun verdict: skip it if you are rushing endgame, as it gives zero permanent character power.',
+      ],
+      pitfallTitle: 'Skip Verdict',
+      pitfallNote:
+        'Confirmed in PoE 2 1.0: Discarded Prototype does NOT award weapon set points, Spirit, or permanent resistances.',
+      faqs: [
+        {
+          q: 'Does Discarded Prototype give passive skill points or permanent stats?',
+          a: 'No. It only gives normal XP and standard drops—no permanent buff or skill points.',
+        },
+        {
+          q: 'Should I detour to kill Discarded Prototype while leveling?',
+          a: 'You can safely skip it on campaign runs unless you happen to pass right by it for extra XP.',
+        },
+      ],
+      searchKeywords: ['discarded prototype', 'doryanis dream', "doryani's dream", 'corrupted expanse', 'skip', 'act 6'],
+    },
+    ko: {
+      title: 'PoE 2 폐기된 프로토타입 (Discarded Prototype) 보상 및 스킵 여부 — 6막',
+      shortTitle: '폐기된 프로토타입 (스킵 가능)',
+      metaDescription:
+        '패스 오브 엑자일 2 6막 도리아니의 꿈에 등장하는 폐기된 프로토타입(Discarded Prototype) 처치 시 영구 패시브 포인트나 스탯 보상이 있는지 확인해 드립니다.',
+      zone: '6막 — 도리아니의 꿈 (Doryani\'s Dream, Lv.61 / Corrupted Expanse 경유)',
+      typeLabel: '선택형 희귀 몬스터 목표',
+      permanentBuffText: '아니오 (스킵 권장)',
+      reward: '일반 경험치 및 일반 드롭 아이템만 제공',
+      tldr: '6막 도리아니의 꿈에 있는 폐기된 프로토타입은 고정 희귀 몬스터 부가 목표일 뿐, 영구 패시브 포인트나 스탯 보상이 전혀 없습니다. 빠른 육성/스피드런 시 안전하게 스킵해도 됩니다.',
+      steps: [
+        '6막 Corrupted Expanse에서 도리아니의 꿈(Doryani\'s Dream, Lv.61)으로 진입합니다.',
+        '굳이 잡으려면 구역 내 고정 희귀 인카운터인 폐기된 프로토타입(Discarded Prototype)을 찾습니다.',
+        '처치 시 일반 경험치와 평범한 아이템만 드롭됩니다.',
+        '결론: 영구 보상이 없으므로 캠페인 돌파 중이라면 돌아가지 말고 바로 지나가세요.',
+      ],
+      pitfallTitle: '육성 시 스킵 판정',
+      pitfallNote:
+        'PoE 2 1.0 기준 폐기된 프로토타입은 패시브 포인트, 정신력(Spirit), 영구 저항 보상을 일절 주지 않습니다.',
+      faqs: [
+        {
+          q: '폐기된 프로토타입을 잡으면 영구 스탯이나 스킬 포인트를 주나요?',
+          a: '아니오. 일반 경험치와 일반 드롭만 주며 영구 보상은 없습니다.',
+        },
+        {
+          q: '캠페인 밀 때 안 잡고 넘어가도 되나요?',
+          a: '네, 아무런 불이익이 없으므로 스피드런 시 완전히 스킵하셔도 됩니다.',
+        },
+      ],
+      searchKeywords: ['폐기된 프로토타입', 'discarded prototype', '도리아니의 꿈', '스킵', '6막'],
+    },
+  },
+  {
+    slug: 'greentusk',
+    actKey: 'act1',
+    actLabelEn: 'Act 1',
+    actLabelKo: '1막 (Act 1)',
+    category: 'Unique Item',
+    permanentBuff: false,
+    relatedSlugs: ['fierce-greathelm', 'knights-sword'],
+    en: {
+      title: 'How to Get Greentusk in PoE 2 — Finn Gamble & Build Guide',
+      shortTitle: 'Greentusk (Unique Sword)',
+      metaDescription:
+        'Greentusk is NOT a quest reward in PoE 2. Learn how to farm it at Lv.10+ by gambling Sanctuary Swords from Finn in Act 1 Clearfell and why Engage builds use it.',
+      zone: 'Act 1 — Clearfell (Finn Gambling, Lv. 10+)',
+      typeLabel: 'Unique One-Handed Sword (Not a Quest)',
+      permanentBuffText: 'No (Unique Equipment)',
+      reward: 'Greentusk Unique Sanctuary Sword',
+      tldr: "Greentusk is a low-level Unique Sanctuary Sword, NOT a quest drop. Reach Lv. 10+ and gamble Sanctuary Swords from Finn in Act 1 Clearfell (farm gamble charges by Ctrl+Clicking Beira of the Rotten Pack) or buy it on trade.",
+      steps: [
+        'Note: Greentusk does not drop from a fixed quest or boss—it is a low-level Unique Sanctuary Sword.',
+        'Level your character to Lv. 10+ so Sanctuary Sword bases appear in Finn\'s gambling window in Act 1 Clearfell.',
+        'Farm gold/gamble attempts quickly by Ctrl+Clicking the Clearfell instance to repeatedly kill Beira of the Rotten Pack.',
+        'Gamble Sanctuary Swords at Finn until Greentusk hits, or purchase one directly on the trade site.',
+      ],
+      pitfallTitle: 'Why Players Search Greentusk',
+      pitfallNote:
+        'Core item for Duelist/Warrior Engage + Eviscerate/Cyclone builds: in off-hand with Engage it rapidly generates Frenzy Charges and applies Parried, while main-hand lets attacks benefit without consuming Parried.',
+      faqs: [
+        {
+          q: 'Is Greentusk a guaranteed quest reward in PoE 2?',
+          a: 'No. It is a Unique Sanctuary Sword best obtained by gambling Sanctuary Swords from Finn in Act 1 Clearfell at Lv. 10+ or via trade.',
+        },
+        {
+          q: 'What level do I need to gamble Greentusk from Finn?',
+          a: 'Reach character Lv. 10 or higher so Sanctuary Sword appears in Finn’s Act 1 Clearfell gamble pool.',
+        },
+      ],
+      searchKeywords: ['greentusk', 'sanctuary sword', 'finn', 'clearfell', 'gamble', 'beira', 'engage', 'eviscerate'],
+    },
+    ko: {
+      title: 'PoE 2 초록엄니 (Greentusk) 얻는 법 — 핀 도박 파밍 & 1막 클리어펠',
+      shortTitle: '초록엄니 (Greentusk)',
+      metaDescription:
+        '패스 오브 엑자일 2 인기 저레벨 고유 한손검 초록엄니(Greentusk) 획득 방법. 퀘스트 보상이 아니며 Lv.10+ 이후 1막 클리어펠 핀(Finn) 도박으로 노리는 법을 정리했습니다.',
+      zone: '1막 — 클리어펠 (Clearfell / 핀 도박, Lv.10+)',
+      typeLabel: '고유 한손검 (퀘스트 아이템 아님)',
+      permanentBuffText: '아니오 (고유 장비)',
+      reward: '초록엄니 (Greentusk) 고유 생츄어리 소드',
+      tldr: '초록엄니는 퀘스트 보상이나 고정 보스 드롭이 아닙니다. 캐릭터 Lv.10+ 달성 후 1막 클리어펠의 핀(Finn)에게 Sanctuary Sword를 도박(베이라 반복 런으로 도박 횟수 수급)하거나 거래소에서 구매하세요.',
+      steps: [
+        '초록엄니(Greentusk)는 퀘스트 보상이 아닌 저레벨 고유 한손검(Unique Sanctuary Sword)입니다.',
+        '캐릭터 레벨 10 이상을 달성해 1막 클리어펠(Clearfell) 핀(Finn)의 도박 목록에 Sanctuary Sword 베이스가 뜨도록 합니다.',
+        '도박 횟수와 골드가 부족하면 클리어펠을 Ctrl+클릭으로 리셋하며 썩은 무리의 베이라(Beira)를 반복 처치해 도박 횟수를 모읍니다.',
+        '핀에게 Sanctuary Sword를 집중 도박하거나 거래소에서 직접 구매합니다.',
+      ],
+      pitfallTitle: '인기 이유 (Engage 빌드 핵심)',
+      pitfallNote:
+        '듀얼리스트/워리어의 Engage + Eviscerate / Cyclone 빌드에 쓰입니다. 보조 무기로 격분(Frenzy) 충전과 Parried 취약 상태를 빠르게 걸거나, 주 무기로 Parried를 소모하지 않고 효과를 챙길 수 있습니다.',
+      faqs: [
+        {
+          q: '초록엄니는 특정 퀘스트를 깨면 확정으로 주나요?',
+          a: '아니오. 퀘스트 보상이 아니며, Lv.10+ 이후 1막 핀(Finn) 도박이나 거래소를 통해 구해야 합니다.',
+        },
+        {
+          q: '핀 도박 횟수는 어떻게 빨리 모으나요?',
+          a: '1막 클리어펠 인스턴스를 Ctrl+클릭으로 초기화하면서 Beira of the Rotten Pack을 반복 처치하면 도박 횟수를 빠르게 쌓을 수 있습니다.',
+        },
+      ],
+      searchKeywords: ['초록엄니', 'greentusk', '핀', 'finn', '도박', '클리어펠', 'sanctuary sword', '베이라'],
+    },
+  },
+  {
+    slug: 'fierce-greathelm',
+    actKey: 'endgame',
+    actLabelEn: 'Lv. 51 Base',
+    actLabelKo: 'Lv.51 베이스',
+    category: 'Base Item',
+    permanentBuff: false,
+    relatedSlugs: ['greentusk', 'third-ascendancy'],
+    en: {
+      title: 'Fierce Greathelm PoE 2 — Blood Price Base (Not a Quest)',
+      shortTitle: 'Fierce Greathelm',
+      metaDescription:
+        'Fierce Greathelm is not a quest item in PoE 2. It is the Lv. 51 Strength helmet base (94 Str) used for the popular Blood Price unique helmet.',
+      zone: 'Lv. 51+ Drops (94 Strength Requirement)',
+      typeLabel: 'Strength Helmet Base (Not a Quest)',
+      permanentBuffText: 'No (Crafting / Chance Base)',
+      reward: 'Base item for Blood Price unique helmet',
+      tldr: 'Fierce Greathelm is NOT a quest item—it is a Lv. 51 high-Armour Strength helmet base (94 Str). Players hunt it because it is the base type for the meta unique helmet Blood Price.',
+      steps: [
+        'Clarification: Do not look for an NPC turn-in—Fierce Greathelm is an equippable Lv. 51 Strength helmet base.',
+        'Ensure you are farming Lv. 51+ zones (late campaign / endgame) with 94 Strength to equip it.',
+        'Pick up white/normal Fierce Greathelm bases if you plan to Orb of Chance / craft toward the Blood Price unique.',
+        'Blood Price grants Blood Magic, added Physical Damage based on Life cost, and Life reservation around nearby enemies (popular on Master at Arms builds).',
+      ],
+      faqs: [
+        {
+          q: 'Is Fierce Greathelm a quest item in PoE 2?',
+          a: 'No. It is a Lv. 51 Strength helmet base (requires 94 Strength), not a quest item.',
+        },
+        {
+          q: 'Why is Fierce Greathelm so searched in PoE 2 1.0?',
+          a: 'It is the base item for the popular unique helmet Blood Price, used in Blood Magic and Master at Arms builds.',
+        },
+      ],
+      searchKeywords: ['fierce greathelm', 'blood price', 'helmet base', 'strength', 'master at arms', 'blood magic'],
+    },
+    ko: {
+      title: 'PoE 2 사나운 대형 투구 (Fierce Greathelm) — 피의 대가 베이스 아이템',
+      shortTitle: '사나운 대형 투구 (Fierce Greathelm)',
+      metaDescription:
+        '패스 오브 엑자일 2 사나운 대형 투구(Fierce Greathelm)는 퀘스트 아이템이 아니라 Lv.51 힘 베이스 투구이며, 인기 고유 투구 피의 대가(Blood Price)의 베이스입니다.',
+      zone: 'Lv.51+ 지역 드롭 (요구 힘 94)',
+      typeLabel: '힘 베이스 투구 (퀘스트 아이템 아님)',
+      permanentBuffText: '아니오 (고유 베이스 아이템)',
+      reward: '인기 고유 투구 피의 대가 (Blood Price) 베이스',
+      tldr: '사나운 대형 투구는 퀘스트 아이템이 아니라 Lv.51(힘 94 요구) 고방어도 힘 투구 베이스입니다. 1.0 인기 고유 투구 "피의 대가(Blood Price)"의 베이스이기 때문에 검색량이 많습니다.',
+      steps: [
+        '핵심 확인: NPC에게 반납하는 퀘스트 아이템이 아니라 일반 Lv.51 힘 베이스 투구입니다.',
+        '장착에는 레벨 51과 힘 94가 필요하므로 캠페인 후반 또는 엔드게임 지역에서 드롭됩니다.',
+        '고유 투구 "피의 대가(Blood Price)"를 노린다면 일반(흰색) 사나운 대형 투구 베이스를 모아 제작/확률 오브에 활용합니다.',
+        '피의 대가는 혈마법(Blood Magic), 생명력 소모 비례 물리 피해 추가, 주변 적 생명력 점유 효과로 Master at Arms 빌드 등에 널리 쓰입니다.',
+      ],
+      faqs: [
+        {
+          q: '사나운 대형 투구는 퀘스트 아이템인가요?',
+          a: '아니오. 퀘스트와는 무관한 Lv.51 힘(94) 방어구 베이스 아이템입니다.',
+        },
+        {
+          q: '왜 사람들이 사나운 대형 투구를 많이 찾나요?',
+          a: '1.0 메타 고유 투구인 피의 대가(Blood Price)의 원본 베이스 아이템이기 때문입니다.',
+        },
+      ],
+      searchKeywords: ['사나운 대형 투구', 'fierce greathelm', '피의 대가', 'blood price', '베이스', '투구'],
+    },
+  },
+  {
+    slug: 'shark-fin',
+    actKey: 'act4',
+    actLabelEn: 'Act 4',
+    actLabelKo: '4막 (Act 4)',
+    category: 'Hidden Quest',
+    permanentBuff: true,
+    relatedSlugs: ['ichor-of-isolation', 'well-of-souls'],
+    en: {
+      title: "Shark Fin PoE 2 — Kaimana Locations & Kaom's vs Rakiata's",
+      shortTitle: 'Shark Fin (Tribal Medicine)',
+      metaDescription:
+        "Where to get Shark Fin in PoE 2 Act 4 Whakapanu Island, all 3 Kaimana NPC turn-in locations, and permanent reward choice: Kaom's Lesson vs Rakiata's Lesson.",
+      zone: 'Act 4 — Whakapanu Island (Shark Pit)',
+      typeLabel: 'Quest & Permanent Buff',
+      permanentBuffText: "Yes (Permanent Choice: Kaom's or Rakiata's Lesson)",
+      reward: "Kaom's Lesson (+30% Global Defences) OR Rakiata's Lesson",
+      tldr: "Kill The Great White One in Act 4 Whakapanu Island's Shark Pit for the Shark Fin (Tribal Medicine). Turn it in to Kaimana (at Ngakanu, Ngakanu Medicine Circle, or Kingsmarch docks) for a permanent, irreversible choice between Kaom's Lesson and Rakiata's Lesson.",
+      steps: [
+        'Travel to Act 4 — Whakapanu Island and find the coastal Shark Pit area.',
+        'Defeat the optional boss The Great White One to loot the Shark Fin quest item (Tribal Medicine).',
+        'Turn in Shark Fin to Kaimana at one of 3 possible locations depending on story progress: (1) Ngakanu village, (2) Ngakanu Medicine Circle, or (3) beside the Karui ship at Kingsmarch docks after Act 4.',
+        "Pick your permanent reward carefully (cannot be changed later): Kaom's Lesson (+30% global Armour/Evasion/ES) or Rakiata's Lesson (15% of Armour applies to Elemental Damage / 12% Evasion deflection).",
+      ],
+      pitfallTitle: 'Irreversible Permanent Choice',
+      pitfallNote:
+        "You cannot respec between Kaom's Lesson and Rakiata's Lesson once chosen. Kaom's Lesson is the universal scaling pick (+30% global Armour/Evasion/ES), while Rakiata's Lesson fits Armour/Evasion mitigation builds.",
+      faqs: [
+        {
+          q: 'Where is Kaimana to turn in the Shark Fin in PoE 2?',
+          a: 'Check 3 spots based on your Act 4 progress: Ngakanu village first, then Ngakanu Medicine Circle later in the act, or by the Karui ship at Kingsmarch docks once Act 4 is cleared.',
+        },
+        {
+          q: "Should I pick Kaom's Lesson or Rakiata's Lesson?",
+          a: "Kaom's Lesson gives +30% global Armour/Evasion/Energy Shield and works on almost any build; Rakiata's Lesson gives 15% Armour to Elemental / 12% Evasion deflection. The choice is permanent.",
+        },
+      ],
+      searchKeywords: ['shark fin', 'tribal medicine', 'kaimana', 'whakapanu island', 'great white one', 'kaoms lesson', 'rakiatas lesson', 'act 4'],
+    },
+    ko: {
+      title: 'PoE 2 상어 지느러미 (Shark Fin) 반납 위치 & 영구 보상 선택 공략',
+      shortTitle: '상어 지느러미 (Shark Fin)',
+      metaDescription:
+        '패스 오브 엑자일 2 4막 와카파누 섬 상어 지느러미(부족의 의학) 드롭 위치, 카이마나(Kaimana) NPC 3곳 위치, 카옴의 가르침 vs 라키아타의 가르침 영구 보상 선택 가이드.',
+      zone: '4막 — 와카파누 섬 (Whakapanu Island) Shark Pit',
+      typeLabel: '퀘스트 & 영구 스탯 보상',
+      permanentBuffText: '예 (영구 버프 2택 1 — 변경 불가)',
+      reward: 'Kaom\'s Lesson (전역 방어 +30%) 또는 Rakiata\'s Lesson',
+      tldr: '4막 와카파누 섬 해변 Shark Pit에서 선택 보스 The Great White One을 처치해 상어 지느러미를 얻은 뒤, 카이마나(Kaimana)에게 반납하면 영구 버프(변경 불가)를 2가지 중 1개 선택합니다.',
+      steps: [
+        '4막 와카파누 섬(Whakapanu Island) 해변의 Shark Pit 구역으로 이동합니다.',
+        '선택형 보스 The Great White One을 처치해 퀘스트 아이템 상어 지느러미(부족의 의학 / Tribal Medicine)를 획득합니다.',
+        '진행도에 따라 카이마나(Kaimana) NPC의 3곳 중 한 곳을 찾아 반납합니다: ① Ngakanu 마을 → ② 스토리 진행 후 Ngakanu Medicine Circle → ③ 4막 완료 후 킹스마치 부두 카루이 배 옆.',
+        '영구 보상 2가지 중 하나를 신중히 선택합니다 (선택 후 변경 불가): Kaom\'s Lesson (+30% 전역 방어도/회피/에너지 보호막) 또는 Rakiata\'s Lesson (방어도 15% 원소 피해 적용 / 회피 12% 편향).',
+      ],
+      pitfallTitle: '영구 보상 — 선택 후 변경 불가',
+      pitfallNote:
+        '한 번 고르면 바꿀 수 없습니다. 범용성 면에서는 전역 방어도/회피/에쉴 +30%를 주는 Kaom\'s Lesson이 가장 무난하며, 원소 방어 및 회피 편향 세팅이면 Rakiata\'s Lesson을 고릅니다.',
+      faqs: [
+        {
+          q: '상어 지느러미를 얻었는데 카이마나가 안 보여요.',
+          a: '4막 진행도에 따라 위치가 바뀝니다. Ngakanu 마을 → Ngakanu Medicine Circle → 4막 클리어 후에는 킹스마치 부두의 카루이 배 옆을 확인하세요.',
+        },
+        {
+          q: 'Kaom\'s Lesson과 Rakiata\'s Lesson 중 무엇이 좋나요?',
+          a: '대부분의 빌드는 +30% 전역 방어도/회피/에쉴을 주는 Kaom\'s Lesson이 유리합니다. 선택 후 변경할 수 없으니 빌드 방어 기제를 보고 결정하세요.',
+        },
+      ],
+      searchKeywords: ['상어 지느러미', 'shark fin', '부족의 의학', '카이마나', 'kaimana', '와카파누 섬', 'kaoms lesson', 'rakiatas lesson', '4막'],
+    },
+  },
+  {
+    slug: 'ancient-beacons',
+    actKey: 'act3',
+    actLabelEn: 'Act 3 + Interludes',
+    actLabelKo: '3막 + 막간 (Interludes)',
+    category: 'Unlock',
+    permanentBuff: true,
+    relatedSlugs: ['gnawing-alcove', 'third-ascendancy'],
+    en: {
+      title: 'Ancient Beacons PoE 2 — Act 3 Bug & Temple Unlock',
+      shortTitle: 'Ancient Beacons (12/12)',
+      metaDescription:
+        "Stuck on Ancient Beacons (Fate of the Vaal) in PoE 2 Act 3? Activate 6 beacons in Act 3 and 6 in Interludes (Ashen Forest) to unlock Atziri's Temple.",
+      zone: 'Act 3 (Present) + Interludes (Past, e.g. Ashen Forest)',
+      typeLabel: 'Quest & Endgame Unlock',
+      permanentBuffText: "Yes (Unlocks Vaal Ruins / Atziri's Temple)",
+      reward: "Vaal Ruins / Temple Console & Atziri's Temple path",
+      tldr: "Fate of the Vaal requires activating 12 Ancient Beacons across TWO phases: 6 in Act 3 and 6 in the Interludes (such as Ashen Forest). Clearing Act 3 and still seeing it incomplete is completely normal.",
+      steps: [
+        'In Act 3, clear monsters around each of the 6 Ancient Beacons to gather Energised Crystals and charge/activate them.',
+        'Do not panic if the Fate of the Vaal quest stays incomplete after finishing all 6 beacons in Act 3—this is intended.',
+        'Progress into the Interludes (Past timeline), including zones like Ashen Forest, and activate the remaining 6 Ancient Beacons (12 total).',
+        "Completing all 12 unlocks the Vaal Ruins / Temple Console and opens the path toward endgame Atziri's Temple.",
+      ],
+      pitfallTitle: 'Why It Looks Stuck in Act 3',
+      pitfallNote:
+        'Act 3 only contains half (6 of 12) of the Ancient Beacons. You must continue into the Interludes to finish the remaining 6.',
+      faqs: [
+        {
+          q: 'I cleared all of Act 3—why is Ancient Beacons (Fate of the Vaal) still incomplete?',
+          a: 'That is normal. Act 3 only has the first 6 beacons; the other 6 beacons are located in the Interludes (e.g., Ashen Forest).',
+        },
+        {
+          q: 'What does activating all 12 Ancient Beacons unlock?',
+          a: "It unlocks the Vaal Ruins / Temple Console and the endgame Atziri's Temple progression route.",
+        },
+      ],
+      searchKeywords: ['ancient beacons', 'fate of the vaal', 'energised crystals', 'ashen forest', 'interludes', 'atziri', 'temple console', 'act 3'],
+    },
+    ko: {
+      title: 'PoE 2 고대 봉화 (Ancient Beacons) 3막 미완료 해결 & 아지리 사원 해금',
+      shortTitle: '고대 봉화 (Ancient Beacons)',
+      metaDescription:
+        '패스 오브 엑자일 2 3막 바알의 운명(Fate of the Vaal) 고대 봉화 퀘스트가 3막을 다 밀어도 완료되지 않는 이유. 막간(Interludes) 재의 숲 등 나머지 6개 활성화 방법.',
+      zone: '3막 (현재) + 막간 Interludes (과거 / 예: 재의 숲)',
+      typeLabel: '퀘스트 & 엔드게임 해금',
+      permanentBuffText: '예 (신전 콘솔 / 아지리 사원 루트 해금)',
+      reward: 'Vaal Ruins / Temple Console 및 엔드게임 Atziri\'s Temple 루트 개방',
+      tldr: '바알의 운명(Fate of the Vaal) 퀘스트는 3막에서 6개, 막간(Interludes, 예: 재의 숲)에서 6개—총 12개의 고대 봉화를 켜야 완료됩니다. 3막을 다 돌았는데 미완료로 남아 있는 것이 정상입니다.',
+      steps: [
+        '3막 각 지역의 고대 봉화 주변 몬스터를 처치해 Energised Crystals를 모아 1단계 봉화 6개를 모두 활성화합니다.',
+        '3막에서 6개를 다 켰는데도 퀘스트가 완료되지 않는 것은 버그가 아닌 정상 진행입니다.',
+        '스토리를 진행해 막간(Interludes, 과거 시간대)의 재의 숲(Ashen Forest) 등으로 넘어가 나머지 고대 봉화 6개를 마저 활성화합니다(총 12개).',
+        '12개를 모두 완료하면 Vaal Ruins / Temple Console과 엔드게임 Atziri\'s Temple 루트가 열립니다.',
+      ],
+      pitfallTitle: '3막에서 막힌 것처럼 보이는 이유',
+      pitfallNote:
+        '3막에는 전체 12개 중 절반(6개)만 배치되어 있습니다. 3막을 샅샅이 뒤져도 나머지는 없으니 바로 막간(Interludes)으로 넘어가세요.',
+      faqs: [
+        {
+          q: '3막의 고대 봉화를 다 켰는데 퀘스트가 안 끝나요.',
+          a: '정상입니다. 3막에는 6개만 있고, 나머지 6개는 이후 막간(Interludes / 예: 재의 숲) 지역에서 활성화해야 합니다.',
+        },
+        {
+          q: '고대 봉화 12개를 다 켜면 무엇이 열리나요?',
+          a: 'Vaal Ruins / 신전 콘솔(Temple Console)과 엔드게임 아지리의 사원(Atziri\'s Temple) 루트가 해금됩니다.',
+        },
+      ],
+      searchKeywords: ['고대 봉화', 'ancient beacons', '바알의 운명', 'fate of the vaal', '재의 숲', '막간', 'interludes', '아지리', '3막'],
+    },
+  },
+  {
+    slug: 'well-of-souls',
+    actKey: 'act2',
+    actLabelEn: 'Act 2',
+    actLabelKo: '2막 (Act 2)',
+    category: 'Unlock',
+    permanentBuff: true,
+    relatedSlugs: ['forged-in-blood', 'third-ascendancy'],
+    en: {
+      title: 'Well of Souls PoE 2 — Waypoint & Abyss Reveal Guide',
+      shortTitle: 'Well of Souls',
+      metaDescription:
+        'Unlock the Well of Souls waypoint via Lightless Passage in PoE 2 Act 2 Mastodon Badlands, then use it to Reveal hidden Abyss mods on gear and Waystones.',
+      zone: 'Act 2 — Mastodon Badlands → Lightless Passage',
+      typeLabel: 'Waypoint & Abyss Crafting Unlock',
+      permanentBuffText: 'Yes (Permanent Waypoint & Abyss Reveal Bench)',
+      reward: 'Well of Souls Waypoint + Abyss 3-choice Reveal crafting',
+      tldr: 'Take the southwest cave entrance to Lightless Passage in Act 2 Mastodon Badlands, reach the end, and talk to the Hooded Man to permanently unlock the Well of Souls waypoint—used to Reveal (pick 1 of 3) Abyss mods on rare items and Waystones.',
+      steps: [
+        'Go to Act 2 — Mastodon Badlands and head toward the southwest edge to find the Lightless Passage cave entrance.',
+        'Traverse Lightless Passage to the end and interact with the Hooded Man.',
+        'This permanently unlocks the Well of Souls waypoint for your character.',
+        'Use the Well of Souls whenever you apply Abyss bone materials to rare gear or Waystones: place the item in the bench and click Reveal to choose 1 of 3 powerful hidden modifiers.',
+      ],
+      faqs: [
+        {
+          q: 'How do I unlock the Well of Souls in PoE 2?',
+          a: 'Enter Lightless Passage from the southwest side of Mastodon Badlands in Act 2, reach the end, and speak with the Hooded Man.',
+        },
+        {
+          q: 'What is the Well of Souls used for?',
+          a: 'It is the Abyss crafting station where you Reveal (choose 1 of 3) hidden Abyss modifiers applied with Abyss bones onto rare items or Waystones.',
+        },
+      ],
+      searchKeywords: ['well of souls', 'lightless passage', 'mastodon badlands', 'abyss', 'reveal', 'hooded man', 'waystone', 'act 2'],
+    },
+    ko: {
+      title: 'PoE 2 영혼의 우물 (Well of Souls) 해금 위치 & 심연 제작 사용법 — 2막',
+      shortTitle: '영혼의 우물 (Well of Souls)',
+      metaDescription:
+        '패스 오브 엑자일 2 2막 마스토돈 황무지 빛 없는 통로(Lightless Passage)를 거쳐 영혼의 우물(Well of Souls) 웨이포인트를 해금하고 심연 옵션을 해독(Reveal)하는 방법.',
+      zone: '2막 — 마스토돈 황무지 → 빛 없는 통로 (Lightless Passage)',
+      typeLabel: '웨이포인트 & 심연 제작 해금',
+      permanentBuffText: '예 (영구 웨이포인트 & 심연 제작대)',
+      reward: '영혼의 우물 웨이포인트 + 심연 3택 1 옵션 해독(Reveal)',
+      tldr: '2막 마스토돈 황무지 남서쪽 동굴 입구(빛 없는 통로) 끝에서 후드 쓴 남자(Hooded Man)와 대화하면 영혼의 우물 웨이포인트가 영구 해금됩니다. 심연 뼈 재료로 붙인 숨겨진 옵션을 3택 1로 해독(Reveal)하는 제작대입니다.',
+      steps: [
+        '2막 마스토돈 황무지(Mastodon Badlands) 남서쪽 가장자리에서 빛 없는 통로(Lightless Passage) 동굴 입구를 찾습니다.',
+        '빛 없는 통로를 끝까지 돌파한 뒤 후드 쓴 남자(Hooded Man)와 상호작용합니다.',
+        '영혼의 우물(Well of Souls) 웨이포인트가 영구적으로 해금됩니다.',
+        '희귀 장비나 경로석(Waystone)에 심연 뼈 재료로 숨겨진 속성을 부여한 뒤, 이곳에서 Reveal 버튼을 눌러 3가지 옵션 중 1개를 골라 확정할 수 있습니다.',
+      ],
+      faqs: [
+        {
+          q: '영혼의 우물은 어디서 해금하나요?',
+          a: '2막 마스토돈 황무지 남서쪽의 빛 없는 통로(Lightless Passage) 끝까지 가서 후드 쓴 남자와 대화하면 됩니다.',
+        },
+        {
+          q: '영혼의 우물은 어디에 쓰나요?',
+          a: '심연(Abyss) 핵심 제작대로, 심연 뼈 재료로 장비나 경로석에 붙인 미확인 속성을 3개 중 1개 선택(Reveal)해 강력한 옵션을 뽑는 데 씁니다.',
+        },
+      ],
+      searchKeywords: ['영혼의 우물', 'well of souls', '빛 없는 통로', '마스토돈 황무지', '심연', 'abyss', 'reveal', '2막'],
+    },
+  },
+  {
+    slug: 'third-ascendancy',
+    actKey: 'endgame',
+    actLabelEn: 'Endgame (Lv. 60+)',
+    actLabelKo: '엔드게임 (Lv.60+)',
+    category: 'Unlock',
+    permanentBuff: true,
+    relatedSlugs: ['ancient-beacons', 'well-of-souls'],
+    en: {
+      title: 'PoE 2 Third Ascendancy — Points 5 & 6 (Sekhemas / Chaos)',
+      shortTitle: '3rd Ascendancy (Points 5–6)',
+      metaDescription:
+        'Unlock PoE 2 3rd Ascendancy (Points 5 & 6): clear Floor 3 with a Lv.60+ Djinn Barya (Sekhemas) or 10 rounds with a Lv.75+ Inscribed Ultimatum (Chaos).',
+      zone: 'Endgame / Late Campaign (Lv. 60+)',
+      typeLabel: 'Ascendancy Unlock (Points 5 & 6)',
+      permanentBuffText: 'Yes (+2 Ascendancy Passive Points)',
+      reward: 'Ascendancy Points 5 & 6',
+      tldr: 'Unlock Ascendancy Points 5–6 via either: (1) Trial of the Sekhemas using a Lv. 60+ Djinn Barya and clearing Floor 3, OR (2) Trial of Chaos using a Lv. 75+ Inscribed Ultimatum and clearing 10 rounds. Always verify the green text "Will grant Ascendancy Points" on the key before entering.',
+      steps: [
+        'Route A — Trial of the Sekhemas: Obtain a Djinn Barya with area level 60+ and check its green tooltip.',
+        'Clear through Floor 3 of the Trial of the Sekhemas to earn your 5th and 6th Ascendancy Points.',
+        'Route B — Trial of Chaos: Obtain an Inscribed Ultimatum with area level 75+ (10 trials).',
+        'Complete all 10 rounds of the Trial of Chaos to claim your 5th and 6th Ascendancy Points.',
+      ],
+      pitfallTitle: 'Check the Green Tooltip Before Entering!',
+      pitfallNote:
+        'Hover over your Djinn Barya or Inscribed Ultimatum before starting the run—make sure the bottom green line explicitly says "Will grant Ascendancy Points". Lower-level keys will NOT award points.',
+      faqs: [
+        {
+          q: 'What level Djinn Barya do I need for the 3rd Ascendancy in PoE 2?',
+          a: 'You need a Lv. 60+ Djinn Barya (3 floors) and must clear Floor 3 of the Trial of the Sekhemas.',
+        },
+        {
+          q: 'What level Inscribed Ultimatum gives the 3rd Ascendancy?',
+          a: 'You need a Lv. 75+ Inscribed Ultimatum with 10 rounds in the Trial of Chaos.',
+        },
+      ],
+      searchKeywords: ['third ascendancy', '3rd ascendancy', 'ascendancy points', 'djinn barya', 'trial of the sekhemas', 'inscribed ultimatum', 'trial of chaos'],
+    },
+    ko: {
+      title: 'PoE 2 3차 전직 (5~6포인트) 여는 법 — 시련의 사원 vs 혼돈의 시련',
+      shortTitle: '3차 전직 (전직 포인트 5~6)',
+      metaDescription:
+        '패스 오브 엑자일 2 3차 전직(5~6번째 전직 포인트) 해금 조건 완벽 정리. Lv.60+ 진 바랴(시련의 사원 3층) 또는 Lv.75+ 기록된 울티메텀(혼돈의 시련 10라운드) 주의사항.',
+      zone: '캠페인 후반 / 엔드게임 (Lv.60+)',
+      typeLabel: '전직 포인트 해금 (5~6pt)',
+      permanentBuffText: '예 (영구 전직 포인트 +2)',
+      reward: '전직 패시브 포인트 5~6번째 해금',
+      tldr: '3차 전직(5~6포인트)은 ① 시련의 사원(Lv.60+ 진 바랴로 3층 클리어) 또는 ② 혼돈의 시련(Lv.75+ 기록된 울티메텀으로 10라운드 완주) 두 가지 루트 중 하나로 해금합니다. 입장 전 반드시 입장권 하단 초록색 문구를 확인하세요.',
+      steps: [
+        '루트 ① 시련의 사원 (Trial of the Sekhemas): 지역 레벨 60 이상의 진 바랴(Djinn Barya)를 준비합니다.',
+        '시련의 사원 3층(Floor 3)까지 모두 클리어하면 5~6번째 전직 포인트를 획득합니다.',
+        '루트 ② 혼돈의 시련 (Trial of Chaos): 지역 레벨 75 이상의 기록된 울티메텀(Inscribed Ultimatum, 10라운드)을 준비합니다.',
+        '혼돈의 시련 10라운드를 모두 완주하면 동일하게 3차 전직 포인트를 획득합니다.',
+      ],
+      pitfallTitle: '입장 전 초록색 문구 필수 확인!',
+      pitfallNote:
+        '진 바랴 또는 울티메텀에 마우스를 올렸을 때 하단 초록 글씨로 "전직 포인트를 부여합니다 (Will grant Ascendancy Points)"가 적혀 있어야만 포인트가 지급됩니다. 레벨이 낮은 입장권은 포인트를 주지 않습니다.',
+      faqs: [
+        {
+          q: '3차 전직은 진 바랴 몇 레벨부터 가능한가요?',
+          a: '시련의 사원 루트는 Lv.60 이상의 진 바랴(Djinn Barya)로 3층을 클리어해야 합니다.',
+        },
+        {
+          q: '혼돈의 시련으로 3차 전직을 하려면 조건이 뭔가요?',
+          a: 'Lv.75 이상의 기록된 울티메텀(Inscribed Ultimatum)을 사용해 10라운드를 완료해야 합니다.',
+        },
+      ],
+      searchKeywords: ['3차 전직', '전직 포인트', '진 바랴', 'djinn barya', '시련의 사원', '혼돈의 시련', '울티메텀', 'third ascendancy'],
+    },
+  },
+];

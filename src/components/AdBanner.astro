@@ -1,0 +1,81 @@
+---
+export interface Props {
+  lang?: 'en' | 'ko';
+}
+
+const { lang = 'en' } = Astro.props;
+const desktopKey = import.meta.env.PUBLIC_ADSTERRA_BANNER_728_KEY;
+const mobileKey = import.meta.env.PUBLIC_ADSTERRA_BANNER_320_KEY;
+const showSlot = Boolean(desktopKey || mobileKey || import.meta.env.DEV);
+---
+
+{showSlot && (
+  <aside
+    aria-label={lang === 'ko' ? '스폰서 배너' : 'Sponsored Banner'}
+    class="my-6 flex w-full justify-center"
+  >
+    <!-- Desktop 728x90 -->
+    {(desktopKey || import.meta.env.DEV) && (
+      <div class="hidden md:flex h-[90px] w-[728px] items-center justify-center overflow-hidden rounded border border-[#33291f]/80 bg-[#12100e]">
+        {desktopKey ? (
+          <div class="w-[728px] h-[90px]" data-adsterra-slot="728x90" data-key={desktopKey}>
+            <script
+              is:inline
+              define:vars={{ desktopKey }}
+              type="text/javascript"
+            >
+              window['atOptions'] = {
+                key: desktopKey,
+                format: 'iframe',
+                height: 90,
+                width: 728,
+                params: {},
+              };
+            </script>
+            <script
+              is:inline
+              type="text/javascript"
+              src={`https://www.highperformanceformat.com/${desktopKey}/invoke.js`}
+            ></script>
+          </div>
+        ) : (
+          <span class="text-[11px] uppercase tracking-widest text-[#6b5f52]">
+            Adsterra 728×90 Slot (Dev Preview)
+          </span>
+        )}
+      </div>
+    )}
+
+    <!-- Mobile 320x50 -->
+    {(mobileKey || import.meta.env.DEV) && (
+      <div class="flex md:hidden h-[50px] w-[320px] items-center justify-center overflow-hidden rounded border border-[#33291f]/80 bg-[#12100e]">
+        {mobileKey ? (
+          <div class="w-[320px] h-[50px]" data-adsterra-slot="320x50" data-key={mobileKey}>
+            <script
+              is:inline
+              define:vars={{ mobileKey }}
+              type="text/javascript"
+            >
+              window['atOptions'] = {
+                key: mobileKey,
+                format: 'iframe',
+                height: 50,
+                width: 320,
+                params: {},
+              };
+            </script>
+            <script
+              is:inline
+              type="text/javascript"
+              src={`https://www.highperformanceformat.com/${mobileKey}/invoke.js`}
+            ></script>
+          </div>
+        ) : (
+          <span class="text-[10px] uppercase tracking-wider text-[#6b5f52]">
+            Adsterra 320×50 Slot (Dev Preview)
+          </span>
+        )}
+      </div>
+    )}
+  </aside>
+)}

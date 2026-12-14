@@ -1,0 +1,90 @@
+<canvas
+  id="poe2-ember-canvas"
+  aria-hidden="true"
+  class="pointer-events-none absolute inset-0 h-full w-full opacity-75"
+></canvas>
+
+<script is:inline>
+  (() => {
+    const canvas = document.getElementById('poe2-ember-canvas');
+    if (!(canvas instanceof HTMLCanvasElement)) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+
+    let width = 0;
+    let height = 0;
+    let rafId = 0;
+    const pointer = { x: -999, y: -999 };
+
+    const resize = () => {
+      const rect = canvas.getBoundingClientRect();
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      width = rect.width;
+      height = rect.height;
+      canvas.width = Math.max(1, Math.floor(width * dpr));
+      canvas.height = Math.max(1, Math.floor(height * dpr));
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    };
+
+    const count = 42;
+    const particles = Array.from({ length: count }, (_, i) => ({
+      x: Math.random() * 1200,
+      y: Math.random() * 520,
+      r: 1.1 + (i % 3) * 0.7,
+      vx: (Math.random() - 0.5) * 0.28,
+      vy: -0.18 - Math.random() * 0.38,
+      alpha: 0.25 + Math.random() * 0.55,
+      gold: i % 4 !== 0,
+    }));
+
+    const onMove = (e) => {
+      const rect = canvas.getBoundingClientRect();
+      pointer.x = e.clientX - rect.left;
+      pointer.y = e.clientY - rect.top;
+    };
+
+    const tick = () => {
+      ctx.clearRect(0, 0, width, height);
+
+      for (let i = 0; i < particles.length; i++) {
+        const p = particles[i];
+        p.x += p.vx;
+        p.y += p.vy;
+
+        const dx = p.x - pointer.x;
+        const dy = p.y - pointer.y;
+        const distSq = dx * dx + dy * dy;
+        if (distSq < 11000 && distSq > 1) {
+          const dist = Math.sqrt(distSq);
+          p.x += (dx / dist) * 0.65;
+          p.y += (dy / dist) * 0.65;
+        }
+
+        if (p.y < -10) {
+          p.y = height + 10;
+          p.x = Math.random() * width;
+        }
+        if (p.x < -10) p.x = width + 10;
+        if (p.x > width + 10) p.x = -10;
+
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fillStyle = p.gold
+          ? `rgba(212, 175, 55, ${p.alpha})`
+          : `rgba(220, 72, 54, ${p.alpha * 0.85})`;
+        ctx.fill();
+      }
+
+      rafId = requestAnimationFrame(tick);
+    };
+
+    resize();
+    window.addEventListener('resize', resize, { passive: true });
+    window.addEventListener('pointermove', onMove, { passive: true });
+    rafId = requestAnimationFrame(tick);
+
+    window.addEventListener('pagehide', () => cancelAnimationFrame(rafId), { once: true });
+  })();
+</script>

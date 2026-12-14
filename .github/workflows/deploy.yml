@@ -1,0 +1,63 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build static site
+        env:
+          ASTRO_TELEMETRY_DISABLED: '1'
+          SITE_URL: https://poe2quests.github.io
+          PUBLIC_ADSTERRA_BANNER_728_KEY: ${{ vars.PUBLIC_ADSTERRA_BANNER_728_KEY }}
+          PUBLIC_ADSTERRA_BANNER_320_KEY: ${{ vars.PUBLIC_ADSTERRA_BANNER_320_KEY }}
+          PUBLIC_ADSTERRA_NATIVE_KEY: ${{ vars.PUBLIC_ADSTERRA_NATIVE_KEY }}
+          PUBLIC_ADSTERRA_HEAD_SCRIPT: ${{ vars.PUBLIC_ADSTERRA_HEAD_SCRIPT }}
+          PUBLIC_UMAMI_WEBSITE_ID: ${{ vars.PUBLIC_UMAMI_WEBSITE_ID }}
+          PUBLIC_UMAMI_SRC: ${{ vars.PUBLIC_UMAMI_SRC }}
+          PUBLIC_GSC_VERIFICATION: ${{ vars.PUBLIC_GSC_VERIFICATION }}
+        run: pnpm build
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
