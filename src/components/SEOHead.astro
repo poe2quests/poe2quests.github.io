@@ -30,7 +30,8 @@ const canonicalUrl = `${siteBase}${normalize(canonicalPath)}`;
 const enUrl = `${siteBase}${normalize(enPath)}`;
 const koUrl = `${siteBase}${normalize(koPath)}`;
 const ogImageUrl = `${siteBase}/og-image.png`;
-const gscVerification = import.meta.env.PUBLIC_GSC_VERIFICATION;
+const gscVerification =
+  import.meta.env.PUBLIC_GSC_VERIFICATION || 'PNesw5T_utEAZhLvAaPvsuCaw372g19p6LucyzQetlI';
 
 const schemas = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 ---
