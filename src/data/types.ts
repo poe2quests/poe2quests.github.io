@@ -28,6 +28,12 @@ export interface GuideLocalizedContent {
   searchKeywords: string[];
 }
 
+export interface GuideVideo {
+  id: string;
+  title: string;
+  channel: string;
+}
+
 export interface GuideEntry {
   slug: string;
   actKey: 'act1' | 'act2' | 'act3' | 'act4' | 'act5' | 'act6' | 'endgame';
@@ -36,6 +42,7 @@ export interface GuideEntry {
   category: GuideCategory;
   permanentBuff: boolean;
   skipSafe?: boolean;
+  video?: GuideVideo;
   relatedSlugs: string[];
   en: GuideLocalizedContent;
   ko: GuideLocalizedContent;

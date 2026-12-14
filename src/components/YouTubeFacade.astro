@@ -1,0 +1,77 @@
+---
+import type { GuideVideo, Lang } from '../data/types';
+
+export interface Props {
+  slug: string;
+  video: GuideVideo;
+  lang: Lang;
+}
+
+const { slug, video, lang } = Astro.props;
+const posterSrc = `/images/guides/${slug}.jpg`;
+---
+
+<section class="poe-card rounded-xl p-5 space-y-3" aria-labelledby="video-heading">
+  <div class="flex flex-wrap items-center justify-between gap-2">
+    <h2 id="video-heading" class="text-sm font-bold uppercase tracking-wider text-[#d4af37]">
+      {lang === 'ko' ? '실제 게임플레이 영상 가이드' : 'Video Walkthrough'}
+    </h2>
+    <span class="text-xs text-[#9e9180]">{video.channel}</span>
+  </div>
+
+  <div
+    class="yt-facade group relative aspect-video w-full overflow-hidden rounded-xl border border-[#33291f] bg-[#0b0a09]"
+    data-yt-id={video.id}
+    data-yt-title={video.title}
+  >
+    <img
+      src={posterSrc}
+      alt={video.title}
+      width="1280"
+      height="720"
+      loading="lazy"
+      decoding="async"
+      class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+    />
+    <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/70 via-black/15 to-transparent" />
+    <button
+      type="button"
+      aria-label={lang === 'ko' ? `영상 재생: ${video.title}` : `Play video: ${video.title}`}
+      class="poe-btn absolute inset-0 flex flex-col items-center justify-center gap-3 text-[#ede5d8] focus:outline-none"
+    >
+      <span class="flex h-16 w-16 items-center justify-center rounded-full border-2 border-[#d4af37] bg-[#0b0a09]/85 text-[#f0d479] shadow-[0_0_24px_rgba(212,175,55,0.35)] transition-transform duration-200 group-hover:scale-110">
+        <svg viewBox="0 0 24 24" class="h-7 w-7 translate-x-0.5 fill-current" aria-hidden="true">
+          <path d="M8 5v14l11-7z" />
+        </svg>
+      </span>
+      <span class="max-w-lg px-4 text-center text-xs sm:text-sm font-semibold text-[#ede5d8] drop-shadow">
+        {video.title}
+      </span>
+    </button>
+  </div>
+</section>
+
+<script is:inline>
+  (() => {
+    document.querySelectorAll('.yt-facade').forEach((wrap) => {
+      if (wrap.getAttribute('data-bound') === '1') return;
+      wrap.setAttribute('data-bound', '1');
+      const btn = wrap.querySelector('button');
+      if (!btn) return;
+      btn.addEventListener('click', () => {
+        const id = wrap.getAttribute('data-yt-id');
+        const title = wrap.getAttribute('data-yt-title') || 'YouTube video';
+        if (!id) return;
+        const iframe = document.createElement('iframe');
+        iframe.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
+        iframe.title = title;
+        iframe.allow =
+          'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+        iframe.allowFullscreen = true;
+        iframe.className = 'h-full w-full border-0';
+        wrap.innerHTML = '';
+        wrap.appendChild(iframe);
+      });
+    });
+  })();
+</script>

@@ -216,6 +216,11 @@ export const GUIDES_PART_2: GuideEntry[] = [
     actLabelKo: '4막 (Act 4)',
     category: 'Hidden Quest',
     permanentBuff: true,
+    video: {
+      id: 'U-yzuZ_5Olc',
+      title: 'How to Use Shark Fin in Path of Exile 2 - Tribal Medicine Quest',
+      channel: 'Watermaron',
+    },
     relatedSlugs: ['ichor-of-isolation', 'well-of-souls'],
     en: {
       title: "Shark Fin PoE 2 — Kaimana Locations & Kaom's vs Rakiata's",
@@ -287,6 +292,11 @@ export const GUIDES_PART_2: GuideEntry[] = [
     actLabelKo: '3막 + 막간 (Interludes)',
     category: 'Unlock',
     permanentBuff: true,
+    video: {
+      id: '2twQT_e2gUs',
+      title: 'PoE 2: How to Unlock Vaal Temple in 0.5 (All Ancient Beacons Locations)',
+      channel: 'TheBugWarrior',
+    },
     relatedSlugs: ['gnawing-alcove', 'third-ascendancy'],
     en: {
       title: 'Ancient Beacons PoE 2 — Act 3 Bug & Temple Unlock',
@@ -358,6 +368,11 @@ export const GUIDES_PART_2: GuideEntry[] = [
     actLabelKo: '2막 (Act 2)',
     category: 'Unlock',
     permanentBuff: true,
+    video: {
+      id: 'Dn3p6ZCrja0',
+      title: 'Path of Exile 2: How to UNLOCK The Well of Souls (Full Guide)',
+      channel: 'DOKH0',
+    },
     relatedSlugs: ['forged-in-blood', 'third-ascendancy'],
     en: {
       title: 'Well of Souls PoE 2 — Waypoint & Abyss Reveal Guide',
@@ -423,6 +438,11 @@ export const GUIDES_PART_2: GuideEntry[] = [
     actLabelKo: '엔드게임 (Lv.60+)',
     category: 'Unlock',
     permanentBuff: true,
+    video: {
+      id: 'A7WHJclX-ss',
+      title: '[POE 2] Guide to getting your 3rd Ascension | Floor 1-3 Guide | Trial of Sekhemas',
+      channel: 'Sheepishly',
+    },
     relatedSlugs: ['ancient-beacons', 'well-of-souls'],
     en: {
       title: 'PoE 2 Third Ascendancy — Points 5 & 6 (Sekhemas / Chaos)',

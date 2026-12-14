@@ -5,6 +5,7 @@ import NativeAd from './NativeAd.astro';
 import InteractiveSteps from './InteractiveSteps';
 import DecisionTools from './DecisionTools';
 import PuzzleSchematic from './PuzzleSchematic.astro';
+import YouTubeFacade from './YouTubeFacade.astro';
 import { getRelatedGuides, type GuideEntry, type Lang } from '../data/guides';
 
 export interface Props {
@@ -159,6 +160,10 @@ const jsonLd = [
 
     <!-- 2. Tactical Visual Schematic (when applicable) -->
     <PuzzleSchematic slug={guide.slug} lang={lang} />
+
+    {guide.video && (
+      <YouTubeFacade slug={guide.slug} video={guide.video} lang={lang} />
+    )}
 
     <!-- 3. Interactive Step-by-Step Guide -->
     <section class="poe-card rounded-xl p-5 space-y-4" aria-labelledby="steps-heading">

@@ -2,7 +2,7 @@ import { GUIDES_PART_1 } from './guides-part1';
 import { GUIDES_PART_2 } from './guides-part2';
 import type { GuideEntry } from './types';
 
-export type { GuideCategory, GuideEntry, GuideFAQ, GuideLocalizedContent, Lang } from './types';
+export type { GuideCategory, GuideEntry, GuideFAQ, GuideLocalizedContent, GuideVideo, Lang } from './types';
 
 export const GUIDES: GuideEntry[] = [...GUIDES_PART_1, ...GUIDES_PART_2];
 

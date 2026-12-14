@@ -8,6 +8,11 @@ export const GUIDES_PART_1: GuideEntry[] = [
     actLabelKo: '1막 (Act 1)',
     category: 'Hidden Quest',
     permanentBuff: false,
+    video: {
+      id: 'BUPtugmkYn0',
+      title: 'Path of Exile 2 - Part 5 - Clearing the Cemetery of the Eternals',
+      channel: 'Eletodd Games',
+    },
     relatedSlugs: ['forged-in-blood', 'blood-basin', 'greentusk'],
     en: {
       title: "Knight's Sword PoE 2 — Location & Orb of Alchemy Reward",
@@ -343,6 +348,11 @@ export const GUIDES_PART_1: GuideEntry[] = [
     actLabelKo: '5막 (Act 5)',
     category: 'Hidden Quest',
     permanentBuff: false,
+    video: {
+      id: 'n8wkiBOHHqw',
+      title: 'All Secrets & Puzzles in The Cisterns Path of Exile 2 1.0',
+      channel: 'WoW Quests',
+    },
     relatedSlugs: ['ornate-display', 'ornate-reserves'],
     en: {
       title: 'The Rat Eater PoE 2 — Rafe & Tier 13 Spirit Gem',
