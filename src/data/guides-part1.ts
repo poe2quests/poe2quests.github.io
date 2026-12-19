@@ -216,12 +216,12 @@ export const GUIDES_PART_1: GuideEntry[] = [
     actLabelKo: '3막 (Act 3)',
     category: 'Hidden Quest',
     permanentBuff: false,
-    relatedSlugs: ['forged-in-blood', 'ichor-of-isolation', 'blood-basin'],
+    relatedSlugs: ['forged-in-blood', 'ichor-of-isolation', 'bubbling-respite'],
     en: {
-      title: 'Gnawing Alcove PoE 2 — Blood Among Filth (Act 3)',
+      title: 'Gnawing Alcove PoE 2 — Location, Quest & Reward (Act 3)',
       shortTitle: 'Gnawing Alcove',
       metaDescription:
-        'How to find the Gnawing Alcove in Path of Exile 2 Act 3 Apex of Filth for Varric’s Blood Among Filth questline.',
+        'Find the Gnawing Alcove in PoE 2 Act 3 Apex of Filth. Exact spawn spots, how to trigger Blood Among Filth with Varric, and what reward it unlocks.',
       zone: 'Act 3 — Apex of Filth',
       typeLabel: 'Hidden Quest / Side Area',
       permanentBuffText: 'No (Quest Chain Progression)',
@@ -283,10 +283,10 @@ export const GUIDES_PART_1: GuideEntry[] = [
     permanentBuff: true,
     relatedSlugs: ['gnawing-alcove', 'forged-in-blood', 'shark-fin'],
     en: {
-      title: 'Ichor of Isolation PoE 2 — Blood Behind Bars & Necromancer',
+      title: 'Ichor of Isolation PoE 2 — Location & Reward (Act 4)',
       shortTitle: 'Ichor of Isolation',
       metaDescription:
-        'How to complete Blood Behind Bars and get Ichor of Isolation in PoE 2 Act 4 Solitary Confinement to unlock the Spined Necromancer unit for Kingsmarch.',
+        'Where to get Ichor of Isolation in PoE 2 Act 4 Solitary Confinement and its reward: unlocks the Spined Necromancer unit for your Kingsmarch army.',
       zone: 'Act 4 — Solitary Confinement (Lv. 47, via Abandoned Prison)',
       typeLabel: 'Quest & Army Unlock',
       permanentBuffText: 'Yes (Unlocks Kingsmarch Spined Necromancer)',
@@ -355,10 +355,10 @@ export const GUIDES_PART_1: GuideEntry[] = [
     },
     relatedSlugs: ['ornate-display', 'ornate-reserves'],
     en: {
-      title: 'The Rat Eater PoE 2 — Rafe & Tier 13 Spirit Gem',
+      title: 'The Rat Eater PoE 2 Reward — Makeshift Prison & Rafe',
       shortTitle: 'The Rat Eater (Rafe)',
       metaDescription:
-        'Find Rafe (The Rat Eater) in Act 5 The Undercroft Makeshift Prison in Path of Exile 2. Follow his hidden stash clues for a Tier 13 Spirit Gem.',
+        'Complete The Rat Eater quest in PoE 2 Act 5 Makeshift Prison (The Undercroft). Talk to Rafe, follow his stash clues, and claim a Tier 13 Spirit Gem reward.',
       zone: 'Act 5 — The Undercroft (Makeshift Prison)',
       typeLabel: 'Hidden Quest / Clues',
       permanentBuffText: 'No (Tier 13 Spirit Gem Reward)',
@@ -491,10 +491,10 @@ export const GUIDES_PART_1: GuideEntry[] = [
     permanentBuff: false,
     relatedSlugs: ['ornate-display', 'the-rat-eater'],
     en: {
-      title: 'Ornate Reserves & Forgotten Tithings PoE 2 Fix',
-      shortTitle: 'Ornate Reserves / Forgotten Tithings',
+      title: 'Forgotten Tithings PoE 2 — Ornate Reserves Fix & Reward',
+      shortTitle: 'Forgotten Tithings / Ornate Reserves',
       metaDescription:
-        'How to open Ornate Reserves in Act 5 Procession Hall (Forgotten Tithings) in Path of Exile 2, plus fixes if the reliquary chest will not click.',
+        'Complete Forgotten Tithings in PoE 2 Act 5 Procession Hall. Check Ornate Reserves rewards (currency only, no permanent buff) and fix the chest click bug.',
       zone: 'Act 5 — Procession Hall (Forgotten Tithings)',
       typeLabel: 'Side Objective (Currency)',
       permanentBuffText: 'No (Currency Drop)',

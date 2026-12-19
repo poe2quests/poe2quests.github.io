@@ -108,7 +108,7 @@ export default function QuestChecklist({ guides, lang }: Props) {
   const tabs: { id: FilterTab; label: string }[] =
     lang === 'ko'
       ? [
-          { id: 'all', label: '전체 (15)' },
+          { id: 'all', label: `전체 (${guides.length})` },
           { id: 'permanent', label: '영구 보상/해금만' },
           { id: 'act1', label: '1막' },
           { id: 'act2', label: '2막' },
@@ -119,7 +119,7 @@ export default function QuestChecklist({ guides, lang }: Props) {
           { id: 'endgame', label: '엔드게임/기타' },
         ]
       : [
-          { id: 'all', label: 'All (15)' },
+          { id: 'all', label: `All (${guides.length})` },
           { id: 'permanent', label: 'Permanent Buffs' },
           { id: 'act1', label: 'Act 1' },
           { id: 'act2', label: 'Act 2' },

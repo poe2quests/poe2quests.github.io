@@ -16,17 +16,17 @@ export const GET: APIRoute = ({ site }) => {
 
   const body = `# PoE 2 1.0 Quest & Secret Atlas
 
-> Bilingual (English & Korean) quick-reference guide for Path of Exile 2 (1.0) hidden quest items, puzzle switches, permanent stat buffs, and endgame unlocks. Verified Dec 14, 2026 against poe2db, Mobalytics, Reddit, and Inven.
+> Bilingual (English & Korean) quick-reference guide for Path of Exile 2 (1.0) hidden quest items, puzzle switches, permanent stat buffs, and endgame unlocks. Updated Dec 19, 2026 against poe2db, Mobalytics, Reddit, and Inven.
 
 - Full English & Korean markdown dump: [llms-full.txt](${base}/llms-full.txt)
 - English Checklist: [Home](${base}/)
 - Korean Checklist: [한국어 홈](${base}/kr/)
 
-## English Guides (15)
+## English Guides (${GUIDES.length})
 
 ${enLines.join('\n')}
 
-## Korean Guides (15)
+## Korean Guides (${GUIDES.length})
 
 ${koLines.join('\n')}
 `;

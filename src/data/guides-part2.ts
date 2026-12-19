@@ -507,4 +507,148 @@ export const GUIDES_PART_2: GuideEntry[] = [
       searchKeywords: ['3차 전직', '전직 포인트', '진 바랴', 'djinn barya', '시련의 사원', '혼돈의 시련', '울티메텀', 'third ascendancy'],
     },
   },
+  {
+    slug: 'bubbling-respite',
+    actKey: 'act3',
+    actLabelEn: 'Act 3',
+    actLabelKo: '3막 (Act 3)',
+    category: 'Side Objective',
+    permanentBuff: false,
+    skipSafe: true,
+    relatedSlugs: ['gnawing-alcove', 'peculiar-fortunes', 'forged-in-blood'],
+    en: {
+      title: 'Bubbling Respite PoE 2 — Location, Mushrooms & Reward',
+      shortTitle: 'Bubbling Respite',
+      metaDescription:
+        'How to complete Bubbling Respite in PoE 2 Act 3 Apex of Filth. Find the Red, Green, and Blue Mushrooms for the Cauldron Keeper to earn 2 Magic Flasks.',
+      zone: 'Act 3 — Apex of Filth',
+      typeLabel: 'Hidden Side Objective (Flasks)',
+      permanentBuffText: 'No (2 Upgraded Magic Flasks)',
+      reward: '2 Upgraded Magic Flasks',
+      tldr: 'In Act 3 Apex of Filth, collect the Red, Green, and Blue Mushrooms dropped in the zone and interact with the Cauldron Keeper’s bubbling cauldron to brew 2 upgraded Magic Flasks. No permanent passive points, so safe to skip in speedruns.',
+      steps: [
+        'Enter Act 3 — Apex of Filth and clear monsters while exploring the zone.',
+        'Pick up all three quest mushrooms: Red Mushroom, Green Mushroom, and Blue Mushroom.',
+        'Locate the Cauldron Keeper NPC standing beside the bubbling cauldron in the same map.',
+        'Interact with the cauldron while carrying all three mushrooms to receive 2 upgraded Magic Flasks.',
+      ],
+      pitfallTitle: 'Do Not Die Before Turning In',
+      pitfallNote:
+        'If you die or reset the instance before turning the mushrooms in at the cauldron, you may need to collect them again. It only grants flasks (no permanent stats), so feel free to skip if your flasks are already set.',
+      faqs: [
+        {
+          q: 'Where is Bubbling Respite in PoE 2?',
+          a: 'Bubbling Respite is located in the Apex of Filth in Act 3, right beside the Cauldron Keeper NPC.',
+        },
+        {
+          q: 'What is the reward for the Red, Green, and Blue Mushrooms?',
+          a: 'Turning all three mushrooms into the Cauldron Keeper’s bubbling cauldron rewards 2 upgraded Magic Flasks. It does not grant permanent character buffs or passive points.',
+        },
+      ],
+      searchKeywords: ['bubbling respite', 'red blue green mushroom', 'cauldron keeper', 'apex of filth', 'act 3', 'magic flask', 'reward'],
+    },
+    ko: {
+      title: 'PoE 2 Bubbling Respite 공략 — 빨강/초록/파랑 버섯 위치 및 보상',
+      shortTitle: 'Bubbling Respite (버섯 솥)',
+      metaDescription:
+        '패스 오브 엑자일 2 3막 오물의 정점(Apex of Filth) Bubbling Respite 공략. 빨간/초록/파란 버섯을 솥 지기에게 전달하고 마법 플라스크 2개를 얻는 법.',
+      zone: '3막 — 오물의 정점 (Apex of Filth)',
+      typeLabel: '숨겨진 보조 목표 (플라스크)',
+      permanentBuffText: '아니오 (강화 마법 플라스크 2개)',
+      reward: '강화 마법 플라스크 2개',
+      tldr: '3막 오물의 정점에서 빨강·초록·파랑 버섯 3종을 모두 주운 뒤 같은 맵의 솥 지기(Cauldron Keeper) 옆 끓는 솥과 상호작용하면 마법 플라스크 2개를 받습니다. 영구 스탯 보상은 없어 스킵해도 무방합니다.',
+      steps: [
+        '3막 오물의 정점(Apex of Filth)에 입장해 맵을 탐색하며 몬스터를 처치합니다.',
+        '퀘스트 아이템인 빨간 버섯, 초록 버섯, 파란 버섯 3개를 모두 획득합니다.',
+        '같은 구역에 있는 솥 지기(Cauldron Keeper)와 끓는 솥을 찾습니다.',
+        '버섯 3개를 소지한 상태로 솥과 상호작용해 강화 마법 플라스크 2개를 수령합니다.',
+      ],
+      pitfallTitle: '반납 전 사망 주의',
+      pitfallNote:
+        '버섯을 넣기 전에 사망하거나 인스턴스를 초기화하면 다시 주워야 할 수 있습니다. 영구 버프는 없으므로 플라스크가 충분하다면 건너뛰어도 됩니다.',
+      faqs: [
+        {
+          q: 'Bubbling Respite 보상은 영구 스탯인가요?',
+          a: '아닙니다. 강화 마법 플라스크 2개만 지급되며 패시브 포인트나 영구 스탯 보상은 없습니다.',
+        },
+        {
+          q: '빨강, 초록, 파랑 버섯은 어디에 쓰나요?',
+          a: '오물의 정점에 있는 솥 지기(Cauldron Keeper)의 끓는 솥에 모두 넣으면 보상을 받을 수 있습니다.',
+        },
+      ],
+      searchKeywords: ['bubbling respite', '오물의 정점', '빨강 초록 파랑 버섯', 'cauldron keeper', '3막', '플라스크'],
+    },
+  },
+  {
+    slug: 'peculiar-fortunes',
+    actKey: 'act3',
+    actLabelEn: 'Act 3',
+    actLabelKo: '3막 (Act 3)',
+    category: 'Side Objective',
+    permanentBuff: false,
+    skipSafe: true,
+    relatedSlugs: ['bubbling-respite', 'gnawing-alcove', 'ornate-display'],
+    en: {
+      title: 'Peculiar Fortunes & Treasures PoE 2 — Idol Locations & Gold',
+      shortTitle: 'Peculiar Fortunes (Idols)',
+      metaDescription:
+        'What to do with Golden, Glorious, Grand, Exquisite, Elegant & Exceptional Idols in PoE 2 Act 3 (Utzaal & Aggorat). Sell them to Oswald for Gold.',
+      zone: 'Act 3 — Utzaal & Aggorat',
+      typeLabel: 'Optional Treasure Items (Gold)',
+      permanentBuffText: 'No (Vendor for Gold)',
+      reward: 'Gold (500–1,000 per idol via Oswald)',
+      tldr: 'The Act 3 quest-labeled Idols found in Utzaal (Golden, Glorious, Grand) and Aggorat (Exquisite, Elegant, Exceptional) are optional treasures. Sell them directly to Oswald in the Ziggurat Encampment for Gold—there is no permanent passive reward.',
+      steps: [
+        'Explore Act 3 — Utzaal to pick up the Golden Idol, Glorious Idol, and Grand Idol.',
+        'Explore Act 3 — Aggorat to pick up the Exquisite Idol, Elegant Idol, and Exceptional Idol.',
+        'Return to town (Ziggurat Encampment) and speak with Oswald, the treasure hunter vendor.',
+        'Sell the idols to Oswald for Gold (roughly 500–1,000 Gold each) to free up inventory space.',
+      ],
+      pitfallTitle: 'Not Required for Campaign Progression',
+      pitfallNote:
+        'Even though they carry a quest-item label, these idols grant zero passive points or permanent buffs. Only grab them if you want quick Gold for vendor gear or respecs.',
+      faqs: [
+        {
+          q: 'Where do I turn in the Golden, Glorious, and Grand Idols in PoE 2?',
+          a: 'Sell them directly to Oswald in the Ziggurat Encampment (Act 3 town) to receive Gold.',
+        },
+        {
+          q: 'Do Peculiar Treasures idols give permanent stats?',
+          a: 'No. They are optional vendor treasures that only convert into Gold (around 500–1,000 Gold per piece).',
+        },
+      ],
+      searchKeywords: ['peculiar fortunes', 'peculiar treasures', 'golden idol', 'glorious idol', 'grand idol', 'exquisite idol', 'oswald', 'utzaal', 'aggorat', 'act 3'],
+    },
+    ko: {
+      title: 'PoE 2 Peculiar Fortunes 공략 — 3막 우상(Idol) 판매처 및 보상',
+      shortTitle: 'Peculiar Fortunes (우상)',
+      metaDescription:
+        '패스 오브 엑자일 2 3막 웃잘(Utzaal)과 아고랏(Aggorat)에서 얻는 황금/영광/거대 우상 등 퀘스트 아이템 용도. 지구라트 야영지 오스왈드에게 팔아 골드로 교환하세요.',
+      zone: '3막 — 웃잘(Utzaal) & 아고랏(Aggorat)',
+      typeLabel: '선택형 보물 아이템 (골드)',
+      permanentBuffText: '아니오 (상점 골드 판매)',
+      reward: '골드 (개당 약 500~1,000 골드)',
+      tldr: '3막 웃잘(Utzaal)과 아고랏(Aggorat)에서 줍는 퀘스트 표시 우상(Golden/Glorious/Grand/Exquisite/Elegant/Exceptional Idol)은 지구라트 야영지(Ziggurat Encampment)의 오스왈드(Oswald)에게 판매해 골드로 바꾸는 선택형 보물입니다.',
+      steps: [
+        '3막 웃잘(Utzaal)을 탐색하며 Golden Idol, Glorious Idol, Grand Idol을 획득합니다.',
+        '3막 아고랏(Aggorat)에서 Exquisite Idol, Elegant Idol, Exceptional Idol을 획득합니다.',
+        '마을인 지구라트 야영지(Ziggurat Encampment)로 돌아가 오스왈드(Oswald)를 찾습니다.',
+        '우상들을 오스왈드에게 판매해 골드를 받고 인벤토리 공간을 비웁니다.',
+      ],
+      pitfallTitle: '영구 보상 없음 — 스킵 가능',
+      pitfallNote:
+        '인벤토리에는 퀘스트 아이템으로 표시되지만 패시브 포인트나 영구 스탯은 주지 않습니다. 스킬 초기화나 상점 구매용 골드가 필요할 때만 챙기세요.',
+      faqs: [
+        {
+          q: '웃잘·아고랏에서 얻은 우상은 어디에 쓰나요?',
+          a: '3막 마을 지구라트 야영지의 보물 사냥꾼 오스왈드(Oswald)에게 판매해 골드로 교환하면 됩니다.',
+        },
+        {
+          q: 'Peculiar Treasures 우상을 다 모으면 숨겨진 보상이 있나요?',
+          a: '아니오, 별도의 영구 스탯이나 패시브 포인트 보상은 없으며 골드 수급용 아이템입니다.',
+        },
+      ],
+      searchKeywords: ['peculiar fortunes', 'peculiar treasures', '우상', 'golden idol', 'oswald', '웃잘', '아고랏', '3막'],
+    },
+  },
 ];
