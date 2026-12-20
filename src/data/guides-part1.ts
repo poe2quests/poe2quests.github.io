@@ -418,7 +418,7 @@ export const GUIDES_PART_1: GuideEntry[] = [
     actLabelKo: '5막 (Act 5)',
     category: 'Side Objective',
     permanentBuff: false,
-    relatedSlugs: ['ornate-reserves', 'the-rat-eater'],
+    relatedSlugs: ['hidden-room', 'ornate-reserves', 'the-rat-eater'],
     en: {
       title: 'Ornate Display PoE 2 Bug Fix — Exhibit of Wealth',
       shortTitle: 'Ornate Display',

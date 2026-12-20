@@ -80,7 +80,7 @@ export const GUIDES_PART_2: GuideEntry[] = [
     actLabelKo: '1막 (Act 1)',
     category: 'Unique Item',
     permanentBuff: false,
-    relatedSlugs: ['fierce-greathelm', 'knights-sword'],
+    relatedSlugs: ['pragmatism', 'fierce-greathelm', 'knights-sword'],
     en: {
       title: 'How to Get Greentusk in PoE 2 — Finn Gamble & Build Guide',
       shortTitle: 'Greentusk (Unique Sword)',
@@ -221,7 +221,7 @@ export const GUIDES_PART_2: GuideEntry[] = [
       title: 'How to Use Shark Fin in Path of Exile 2 - Tribal Medicine Quest',
       channel: 'Watermaron',
     },
-    relatedSlugs: ['ichor-of-isolation', 'well-of-souls'],
+    relatedSlugs: ['hideouts', 'ichor-of-isolation', 'well-of-souls'],
     en: {
       title: "Shark Fin PoE 2 — Kaimana Locations & Kaom's vs Rakiata's",
       shortTitle: 'Shark Fin (Tribal Medicine)',
@@ -587,7 +587,7 @@ export const GUIDES_PART_2: GuideEntry[] = [
     category: 'Side Objective',
     permanentBuff: false,
     skipSafe: true,
-    relatedSlugs: ['bubbling-respite', 'gnawing-alcove', 'ornate-display'],
+    relatedSlugs: ['sacrificial-heart', 'golden-emblem', 'bubbling-respite'],
     en: {
       title: 'Peculiar Fortunes & Treasures PoE 2 — Idol Locations & Gold',
       shortTitle: 'Peculiar Fortunes (Idols)',
@@ -658,7 +658,7 @@ export const GUIDES_PART_2: GuideEntry[] = [
     actLabelKo: '1막 / 3막 / 5막',
     category: 'Unlock',
     permanentBuff: true,
-    relatedSlugs: ['shark-fin', 'well-of-souls', 'third-ascendancy'],
+    relatedSlugs: ['sacrificial-heart', 'shark-fin', 'pragmatism'],
     en: {
       title: 'PoE 2 1.0 All Permanent Spirit Quests (+100 Spirit Guide)',
       shortTitle: 'All Spirit Quests (+100)',
@@ -733,7 +733,7 @@ export const GUIDES_PART_2: GuideEntry[] = [
     actLabelKo: '5막 (Act 5)',
     category: 'Side Objective',
     permanentBuff: false,
-    relatedSlugs: ['ornate-display', 'ornate-reserves', 'the-rat-eater'],
+    relatedSlugs: ['dark-descent', 'hidden-room', 'ornate-display'],
     en: {
       title: 'PoE 2 Statue Puzzle Solution — Eternal Pantheon Ring of Statues',
       shortTitle: 'Statue Puzzle (Pantheon)',
@@ -869,6 +869,365 @@ export const GUIDES_PART_2: GuideEntry[] = [
         },
       ],
       searchKeywords: ['황금 문장', 'golden emblem', '지콰니의 성소', '오스왈드', 'oswald', '3막'],
+    },
+  },
+  {
+    slug: 'hidden-room',
+    actKey: 'act5',
+    actLabelEn: 'Act 5',
+    actLabelKo: '5막 (Act 5)',
+    category: 'Hidden Quest',
+    permanentBuff: false,
+    relatedSlugs: ['ornate-display', 'dark-descent', 'statue-puzzle'],
+    en: {
+      title: 'Hidden Room PoE 2 — Estate of the High Templar Golden Bust',
+      shortTitle: 'Hidden Room (Estate Bust)',
+      metaDescription:
+        'How to open the Hidden Room in Path of Exile 2 Act 5 Estate of the High Templar. Click the Golden Bust in Dominus’ Bedchamber to slide open the secret wall by the stairs.',
+      zone: 'Act 5 — Estate of the High Templar (Upper Floor)',
+      typeLabel: 'Hidden Secret Room / Puzzle',
+      permanentBuffText: 'No (Bonus Loot & Lore)',
+      reward: 'Bonus loot chests & secret Map Device lore room',
+      tldr: 'In Act 5 Estate of the High Templar, go upstairs to Dominus’ Bedchamber (large canopy bed and Golden Wardrobe) and click the Golden Bust on the nearby table. You will see "Something slides open elsewhere in the house"—return to the top of the main staircase to enter the opened Hidden Room.',
+      steps: [
+        'Clear the ground floor of Act 5 — Estate of the High Templar and climb the main staircase to the upper floor.',
+        'Locate Dominus’ Bedchamber on the second floor, identified by the large canopy bed and a Golden Wardrobe.',
+        'Click the Golden Bust resting on the table/desk right next to the Golden Wardrobe.',
+        'Confirm the prompt "Something slides open elsewhere in the house", then walk back out to the hallway near the top of the central staircase.',
+        'Step through the newly opened secret doorway to loot the bonus chests and inspect the hidden Map Device.',
+      ],
+      pitfallTitle: 'Stuck on Exhibit of Wealth Too?',
+      pitfallNote:
+        'Completing the Bust interaction on the Estate upper floor also helps players who hit the Ornate Display / Exhibit of Wealth click-hitbox bug in the same zone.',
+      faqs: [
+        {
+          q: 'How do I open the hidden room in the Estate of the High Templar in PoE 2?',
+          a: 'Go upstairs to Dominus’ Bedchamber, click the Golden Bust next to the Golden Wardrobe, then return to the top of the main staircase where the hidden wall has slid open.',
+        },
+        {
+          q: 'Does the Act 5 Hidden Room grant permanent passive points?',
+          a: 'No. It contains bonus loot chests and a secret Map Device lore area—no permanent stats or passive points.',
+        },
+      ],
+      searchKeywords: ['hidden room poe2', 'poe 2 hidden room', 'estate of the high templar', 'golden bust', 'dominus bedchamber', 'secret room', 'act 5'],
+    },
+    ko: {
+      title: 'PoE 2 숨겨진 방(Hidden Room) 여는 법 — 5막 고위 대제사장의 저택',
+      shortTitle: '숨겨진 방 (황금 흉상)',
+      metaDescription:
+        '패스 오브 엑자일 2 5막 고위 대제사장의 저택(Estate of the High Templar) 숨겨진 방 여는 방법. 2층 도미누스 침실 황금 흉상(Golden Bust)을 클릭해 계단 옆 비밀 문을 여세요.',
+      zone: '5막 — 고위 대제사장의 저택 (Estate of the High Templar 2층)',
+      typeLabel: '숨겨진 비밀 방 / 기믹',
+      permanentBuffText: '아니오 (보너스 상자 & 로어)',
+      reward: '추가 전리품 상자 및 숨겨진 지도 장치(Map Device) 공간',
+      tldr: '5막 고위 대제사장의 저택 2층 도미누스 침실(큰 침대와 황금 옷장)에서 책상 위 황금 흉상(Golden Bust)을 클릭하면 "저택 어딘가에서 문이 미끄러져 열렸다"는 메시지가 뜹니다. 중앙 큰 계단 위 복도로 돌아가면 숨겨진 방 입구가 열려 있습니다.',
+      steps: [
+        '5막 고위 대제사장의 저택(Estate of the High Templar) 1층을 정리하고 중앙 계단을 통해 2층으로 올라갑니다.',
+        '2층에서 큰 침대와 황금 옷장(Golden Wardrobe)이 놓인 도미누스의 침실을 찾습니다.',
+        '황금 옷장 바로 옆 책상/탁자 위에 있는 황금 흉상(Golden Bust)을 클릭합니다.',
+        '"Something slides open elsewhere in the house" 메시지가 뜨면 침실을 나와 중앙 큰 계단 꼭대기 복도로 돌아갑니다.',
+        '계단 근처에 새로 열린 비밀 통로로 들어가 보너스 전리품 상자와 숨겨진 지도 장치를 확인합니다.',
+      ],
+      pitfallTitle: '같은 구역 Ornate Display 팁',
+      pitfallNote:
+        '고위 대제사장의 저택에서 부의 전시관(Ornate Display)이 클릭되지 않는 버그가 발생했을 때도 2층 흉상 상호작용을 먼저 진행한 뒤 다시 시도하면 해결되는 경우가 많습니다.',
+      faqs: [
+        {
+          q: '5막 저택 숨겨진 방(Hidden Room) 스위치는 어디에 있나요?',
+          a: '2층 도미누스 침실의 황금 옷장 옆 책상에 놓인 황금 흉상(Golden Bust)을 클릭하면 중앙 계단 꼭대기 근처의 비밀 벽이 열립니다.',
+        },
+        {
+          q: '숨겨진 방에서 영구 스탯이나 패시브 포인트를 주나요?',
+          a: '아니오. 추가 전리품 상자와 숨겨진 로어(지도 장치)가 있는 선택형 비밀 구역입니다.',
+        },
+      ],
+      searchKeywords: ['hidden room', '숨겨진 방', '고위 대제사장의 저택', '황금 흉상', 'golden bust', '도미누스 침실', '5막'],
+    },
+  },
+  {
+    slug: 'dark-descent',
+    actKey: 'act5',
+    actLabelEn: 'Act 5',
+    actLabelKo: '5막 (Act 5)',
+    category: 'Hidden Quest',
+    permanentBuff: false,
+    relatedSlugs: ['statue-puzzle', 'hidden-room', 'ornate-reserves'],
+    en: {
+      title: 'Dark Descent PoE 2 — Hidden Switch & Shrine Location (Act 5)',
+      shortTitle: 'Dark Descent (Hidden Lift)',
+      metaDescription:
+        'How to find and finish Dark Descent in Path of Exile 2 Act 5 Eternal Pantheon. Locate the concealed floor lift switch beside the Shrine of the Dark Brother.',
+      zone: 'Act 5 — Eternal Pantheon (via Plaza of Patrons)',
+      typeLabel: 'Hidden Side Encounter',
+      permanentBuffText: 'No (Optional Rare & Completion)',
+      reward: 'Rare monster loot & clears the Dark Descent map icon',
+      tldr: 'Dark Descent in Act 5 Eternal Pantheon (via Plaza of Patrons) points to a hidden downward lift. Find the long cathedral hall ending at the Shrine of the Dark Brother, step onto the concealed floor platform in the corner beside the shrine, click the Switch to ride down, and defeat the rare monster below.',
+      steps: [
+        'Enter Act 5 — Eternal Pantheon (reached via the Plaza of Patrons) and check the map clue ("a ladder, tucked away, forgotten...").',
+        'Explore until you reach a long cathedral hall with a corrupted shrine at the far end (Shrine of the Dark Brother).',
+        'Check the floor corners right beside the shrine to spot a concealed platform/lift.',
+        'Step onto the platform and click the Switch to descend into the hidden sub-chamber.',
+        'Defeat the hidden rare monster inside; the Dark Descent skull marker on your world map will darken to confirm completion.',
+      ],
+      pitfallTitle: 'Easy to Walk Right Past the Switch',
+      pitfallNote:
+        'The lift platform blends into the stone floor near the Shrine of the Dark Brother. Hug the corners beside the shrine and sweep your cursor until the Switch label highlights.',
+      faqs: [
+        {
+          q: 'Where is the Dark Descent entrance in PoE 2?',
+          a: 'Inside Act 5 Eternal Pantheon, go to the end of the long cathedral hall at the Shrine of the Dark Brother and click the hidden lift Switch in the corner beside the shrine.',
+        },
+        {
+          q: 'Does Dark Descent give permanent stats or passive points?',
+          a: 'No. Killing the rare monster in the hidden sub-chamber drops regular rare loot and marks the Dark Descent map icon complete.',
+        },
+      ],
+      searchKeywords: ['dark descent poe2', 'poe 2 dark descent', 'eternal pantheon', 'plaza of patrons', 'shrine of the dark brother', 'hidden switch', 'act 5'],
+    },
+    ko: {
+      title: 'PoE 2 Dark Descent 공략 — 5막 영원의 판테온 숨겨진 스위치 위치',
+      shortTitle: 'Dark Descent (숨겨진 승강기)',
+      metaDescription:
+        '패스 오브 엑자일 2 5막 영원의 판테온(Eternal Pantheon) Dark Descent 숨겨진 목표 공략. Shrine of the Dark Brother 옆 바닥 승강기 스위치를 찾아 지하 희귀 몬스터를 처치하세요.',
+      zone: '5막 — 영원의 판테온 (Eternal Pantheon / Plaza of Patrons 경유)',
+      typeLabel: '숨겨진 부가 인카운터',
+      permanentBuffText: '아니오 (희귀 드롭 & 지도 완료)',
+      reward: '지하 희귀 몬스터 전리품 & 지도 아이콘 완료 처리',
+      tldr: '5막 영원의 판테온의 Dark Descent 목표는 긴 대성당 복도 끝 "Shrine of the Dark Brother" 옆 구석 바닥에 숨겨진 승강기 플랫폼과 스위치를 찾아 작동시키면 됩니다. 아래 방으로 내려가 희귀 몬스터를 잡으면 지도 아이콘이 완료(어두워짐) 처리됩니다.',
+      steps: [
+        '5막 Plaza of Patrons를 거쳐 영원의 판테온(Eternal Pantheon)으로 진입합니다.',
+        '끝부분에 타락한 성소(Shrine of the Dark Brother)가 있는 긴 대성당 복도 구역을 찾습니다.',
+        '성소 바로 옆 양쪽 구석 바닥을 살펴 숨겨진 플랫폼/승강기를 확인합니다.',
+        '플랫폼 위로 올라가 스위치(Switch)를 클릭해 지하 비밀 방으로 내려갑니다.',
+        '지하의 희귀 몬스터를 처치한 뒤 캠페인 지도에서 Dark Descent 아이콘이 어두워졌는지 확인합니다.',
+      ],
+      pitfallTitle: '바닥과 색이 비슷해 놓치기 쉬움',
+      pitfallNote:
+        '승강기 발판이 성소 주변 바닥 타일과 비슷해 그냥 지나치기 쉽습니다. Shrine of the Dark Brother 옆 구석을 훑으며 마우스 커서를 올려 Switch 표시가 뜨는지 확인하세요.',
+      faqs: [
+        {
+          q: 'Dark Descent 입구나 사다리를 못 찾겠어요.',
+          a: '영원의 판테온의 Shrine of the Dark Brother 성소 바로 옆 구석 바닥에 숨겨진 승강기 플랫폼과 스위치가 있습니다.',
+        },
+        {
+          q: 'Dark Descent를 깨면 영구 보상이 있나요?',
+          a: '아니오. 지하 희귀 몬스터 전리품과 지도 아이콘 완료 처리만 주어집니다.',
+        },
+      ],
+      searchKeywords: ['dark descent', '영원의 판테온', 'eternal pantheon', 'shrine of the dark brother', '숨겨진 스위치', '5막'],
+    },
+  },
+  {
+    slug: 'sacrificial-heart',
+    actKey: 'act3',
+    actLabelEn: 'Act 3',
+    actLabelKo: '3막 (Act 3)',
+    category: 'Hidden Quest',
+    permanentBuff: true,
+    relatedSlugs: ['peculiar-fortunes', 'golden-emblem', 'spirit-quests'],
+    en: {
+      title: 'Sacrificial Heart PoE 2 — Aggorat Altar & +2 Passive Points',
+      shortTitle: 'Sacrificial Heart (+2 Passives)',
+      metaDescription:
+        'How to use the Sacrificial Heart quest item in Path of Exile 2 Act 3. Farm it from Vaal Goliaths in Utzaal/Aggorat and stab it at the Aggorat altar for +2 Weapon Set Passive Skill Points.',
+      zone: 'Act 3 — Utzaal & Aggorat (Blood Altar)',
+      typeLabel: 'Hidden Quest & Permanent Passives',
+      permanentBuffText: 'Yes (+2 Weapon Set Passive Skill Points)',
+      reward: 'Permanent +2 Weapon Set Passive Skill Points',
+      tldr: 'The Sacrificial Heart drops from Vaal Goliath enemies in Act 3 Utzaal and Aggorat. Bring it to the ritual blood altar in Aggorat, place the heart on the altar, and click the nearby Sacrificial Dagger to stab it for a permanent +2 Weapon Set Passive Skill Points.',
+      steps: [
+        'Explore Act 3 — Utzaal and Aggorat (past timeline) and kill Vaal Goliath enemies until the Sacrificial Heart quest item drops.',
+        'Carry the Sacrificial Heart through Aggorat until you find the raised ritual blood altar area.',
+        'Interact with the blood altar to place the Sacrificial Heart onto it.',
+        'Pick up / click the Sacrificial Dagger beside the altar to stab the heart and immediately claim your permanent +2 Weapon Set Passive Skill Points.',
+      ],
+      pitfallTitle: 'Do Not Leave It Sitting in Your Inventory',
+      pitfallNote:
+        'Always sacrifice the heart in Aggorat before finishing Act 3 and moving on—leaving it unused wastes 2 permanent passive points until you return to the Aggorat altar.',
+      faqs: [
+        {
+          q: 'Where do I use the Sacrificial Heart in PoE 2?',
+          a: 'Take it to the ritual blood altar in Act 3 Aggorat, place the heart on the altar, and click the Sacrificial Dagger next to it.',
+        },
+        {
+          q: 'What is the reward for Sacrificial Heart in PoE 2?',
+          a: 'You permanently receive +2 Weapon Set Passive Skill Points (Weapon Specialisation passive points).',
+        },
+      ],
+      searchKeywords: ['poe2 sacrificial heart', 'sacrificial heart', 'aggorat altar', 'sacrificial dagger', 'weapon set passive points', 'utzaal', 'vaal goliath', 'act 3'],
+    },
+    ko: {
+      title: 'PoE 2 희생의 심장(Sacrificial Heart) 사용처 — 3막 영구 +2 패시브 포인트',
+      shortTitle: '희생의 심장 (+2 패시브)',
+      metaDescription:
+        '패스 오브 엑자일 2 3막 웃잘·아고랏(Aggorat)에서 드롭되는 희생의 심장(Sacrificial Heart) 사용법. 아고랏 제단에 올리고 단검으로 찔러 영구 무기 세트 패시브 +2 포인트를 받으세요.',
+      zone: '3막 — 웃잘(Utzaal) & 아고랏(Aggorat) 피의 제단',
+      typeLabel: '숨겨진 퀘스트 & 영구 패시브',
+      permanentBuffText: '예 (영구 무기 세트 패시브 +2)',
+      reward: '영구 무기 세트 패시브 스킬 포인트 +2',
+      tldr: '희생의 심장(Sacrificial Heart)은 3막 과거 시간대의 웃잘/아고랏에서 바알 골리앗(Vaal Goliath)이 드롭합니다. 아고랏의 피의 제단에 심장을 올려두고 옆의 희생의 단검(Sacrificial Dagger)으로 찌르면 영구 무기 세트 패시브 포인트 +2를 획득합니다.',
+      steps: [
+        '3막 웃잘(Utzaal) 및 아고랏(Aggorat)에서 바알 골리앗(Vaal Goliath) 몬스터를 처치해 퀘스트 아이템 희생의 심장을 획득합니다.',
+        '희생의 심장을 소지한 채 아고랏(Aggorat) 내부의 의식용 피의 제단(Blood Altar) 구역을 찾습니다.',
+        '제단과 상호작용해 희생의 심장을 제단 위에 올려놓습니다.',
+        '제단 옆의 희생의 단검(Sacrificial Dagger)을 클릭해 심장을 찌르면 영구 무기 세트 패시브 스킬 포인트 +2가 즉시 지급됩니다.',
+      ],
+      pitfallTitle: '3막을 넘기기 전에 꼭 제단에서 사용',
+      pitfallNote:
+        '인벤토리에 넣어둔 채로 지나가면 영구 패시브 2포인트를 놓친 상태로 진행하게 되므로, 아고랏에서 바로 제단 의식을 완료하세요.',
+      faqs: [
+        {
+          q: '희생의 심장(Sacrificial Heart)은 어디에 쓰나요?',
+          a: '3막 아고랏(Aggorat)의 피의 제단에 심장을 올린 뒤 옆의 희생의 단검으로 찌르면 됩니다.',
+        },
+        {
+          q: '희생의 심장 보상은 무엇인가요?',
+          a: '영구적으로 무기 세트 패시브 스킬 포인트(Weapon Set Passive Skill Points) +2를 줍니다.',
+        },
+      ],
+      searchKeywords: ['희생의 심장', 'sacrificial heart', '아고랏', 'aggorat', '웃잘', '무기 세트 패시브', '3막'],
+    },
+  },
+  {
+    slug: 'hideouts',
+    actKey: 'act4',
+    actLabelEn: 'Act 4 + Endgame',
+    actLabelKo: '4막 + 엔드게임',
+    category: 'Unlock',
+    permanentBuff: true,
+    relatedSlugs: ['shark-fin', 'well-of-souls', 'third-ascendancy'],
+    en: {
+      title: 'PoE 2 1.0 Hideouts Unlock Guide — Free Campaign & Atlas Locations',
+      shortTitle: 'All Free Hideouts Unlock',
+      metaDescription:
+        'How to unlock your first free Hideout in PoE 2 1.0 (Act 4 Hostile Takeover / Shoreline Hideout) plus all 4 free Endgame Atlas hideouts: Canal, Felled, Limestone & Shrine.',
+      zone: 'Act 4 Kingsmarch (Singing Caverns) + Endgame Atlas',
+      typeLabel: 'Permanent Account Unlock',
+      permanentBuffText: 'Yes (Account-Wide Hideout Hub)',
+      reward: 'Shoreline Hideout + 4 Atlas Hideouts (Canal, Felled, Limestone, Shrine)',
+      tldr: 'In PoE 2 1.0, unlock your first free hideout during Act 4 by taking the "Hostile Takeover" quest from Ange in Kingsmarch and defeating Diamora in Whakapanu Island’s Singing Caverns (Shoreline Hideout). In Endgame, clear Atlas map nodes marked with the blue Fleur-de-lis icon to unlock Canal, Felled, Limestone, and Shrine Hideouts account-wide.',
+      steps: [
+        'Campaign First Hideout (Act 4): Reach Kingsmarch in Act 4 and pick up the "Hostile Takeover" quest from Ange.',
+        'Travel to Whakapanu Island → Singing Caverns, defeat the boss Diamora, and talk to Ange to claim your first free Shoreline Hideout.',
+        'Endgame Atlas Hideouts: After finishing the campaign, scan your Atlas for map nodes displaying a blue Fleur-de-lis icon (Canal, Felled, Limestone, or Shrine Hideout).',
+        'Run that Atlas node with a Waystone and clear every monster including the boss without dying—once cleared, the hideout tileset is unlocked account-wide.',
+      ],
+      pitfallTitle: 'Do Not Die Before Clearing Atlas Hideout Nodes',
+      pitfallNote:
+        'Endgame hideout nodes require a full clear (all monsters + boss) to unlock. Failing the map means you must locate another blue Fleur-de-lis hideout node on your Atlas.',
+      faqs: [
+        {
+          q: 'When do you unlock your first hideout in PoE 2 1.0?',
+          a: 'In Act 4 via Ange’s "Hostile Takeover" quest in Kingsmarch—defeat Diamora in Singing Caverns (Whakapanu Island) to unlock Shoreline Hideout.',
+        },
+        {
+          q: 'What are the free endgame Atlas hideouts in PoE 2?',
+          a: 'Canal Hideout, Felled Hideout, Limestone Hideout, and Shrine Hideout—look for the blue Fleur-de-lis icon on Atlas nodes and full-clear the map.',
+        },
+      ],
+      searchKeywords: ['poe2 hideouts', 'poe 2 hideout unlock', 'shoreline hideout', 'hostile takeover', 'ange', 'diamora', 'singing caverns', 'canal hideout', 'felled hideout', 'limestone hideout', 'shrine hideout'],
+    },
+    ko: {
+      title: 'PoE 2 1.0 은신처(Hideouts) 해금 총정리 — 4막 무료 은신처 & 아틀라스 4종',
+      shortTitle: '무료 은신처 해금 총정리',
+      metaDescription:
+        '패스 오브 엑자일 2 1.0 무료 은신처 해금 방법: 4막 킹스마치 Ange의 Hostile Takeover 퀘스트(Shoreline) 및 엔드게임 아틀라스 무료 은신처 4종(Canal·Felled·Limestone·Shrine).',
+      zone: '4막 킹스마치 (Singing Caverns) + 엔드게임 아틀라스',
+      typeLabel: '영구 계정 공통 해금',
+      permanentBuffText: '예 (계정 공통 은신처 해금)',
+      reward: 'Shoreline 은신처 + 아틀라스 무료 은신처 4종',
+      tldr: 'PoE 2 1.0에서는 4막 킹스마치의 Ange에게 "Hostile Takeover" 퀘스트를 받아 와카파누 섬 Singing Caverns의 Diamora를 처치하면 첫 무료 은신처(Shoreline Hideout)가 열립니다. 엔드게임에서는 아틀라스 지도의 파란 백합 문양(Fleur-de-lis) 노드를 완전 소탕해 Canal·Felled·Limestone·Shrine 4종을 계정 공통으로 해금합니다.',
+      steps: [
+        '4막 첫 무료 은신처: 4막 킹스마치(Kingsmarch)에 도착해 Ange에게 "Hostile Takeover" 퀘스트를 수락합니다.',
+        '와카파누 섬(Whakapanu Island)의 Singing Caverns로 이동해 보스 Diamora를 처치한 뒤 Ange에게 보고하면 Shoreline Hideout이 해금됩니다.',
+        '엔드게임 무료 은신처 4종: 아틀라스 지도에서 파란색 백합 문양(Fleur-de-lis) 아이콘이 표시된 노드를 찾습니다 (Canal / Felled / Limestone / Shrine).',
+        '해당 노드에 Waystone을 넣고 입장해 보스를 포함한 모든 몬스터를 전멸시키면 은신처가 계정 전체에 영구 해금됩니다.',
+      ],
+      pitfallTitle: '아틀라스 은신처 노드는 사망 주의',
+      pitfallNote:
+        '엔드게임 은신처 노드는 맵 내 모든 몬스터와 보스를 완전히 처치해야 해금됩니다. 도중에 사망해 맵에 실패하면 아틀라스에서 다른 파란 아이콘 노드를 다시 찾아야 합니다.',
+      faqs: [
+        {
+          q: 'PoE 2 1.0에서 첫 은신처는 언제 열리나요?',
+          a: '4막 킹스마치에서 Ange의 "Hostile Takeover" 퀘스트를 받아 Singing Caverns의 Diamora를 처치하면 바로 해금됩니다.',
+        },
+        {
+          q: '엔드게임에서 무료로 얻을 수 있는 은신처는 몇 개인가요?',
+          a: 'Canal, Felled, Limestone, Shrine 4종이며, 아틀라스의 파란 백합 문양 노드를 완전 소탕하면 계정 공통으로 열립니다.',
+        },
+      ],
+      searchKeywords: ['은신처', 'hideouts', 'poe2 은신처', 'shoreline hideout', 'hostile takeover', 'diamora', '아틀라스 은신처', '4막'],
+    },
+  },
+  {
+    slug: 'pragmatism',
+    actKey: 'endgame',
+    actLabelEn: 'Endgame Boss',
+    actLabelKo: '엔드게임 보스',
+    category: 'Unique Item',
+    permanentBuff: false,
+    relatedSlugs: ['spirit-quests', 'greentusk', 'fierce-greathelm'],
+    en: {
+      title: 'Pragmatism PoE 2 — How to Get Maji Platemail Unique Armour',
+      shortTitle: 'Pragmatism (Unique Armour)',
+      metaDescription:
+        'How to get Pragmatism (Maji Platemail) in Path of Exile 2 1.0. Boss-exclusive drop from The King in the Mists (Crux of Nothingness) using An Audience with the King.',
+      zone: 'Endgame — Crux of Nothingness (The King in the Mists)',
+      typeLabel: 'Boss-Restricted Unique Body Armour',
+      permanentBuffText: 'No (Pinnacle Boss Unique)',
+      reward: 'Pragmatism Unique Maji Platemail',
+      tldr: 'Pragmatism (Maji Platemail) is NOT a quest reward or world drop—it is a boss-restricted unique dropped exclusively by The King in the Mists pinnacle encounter at the Crux of Nothingness (accessed with "An Audience with the King" from Ritual Tribute) or bought via trade.',
+      steps: [
+        'Clarification: Pragmatism cannot drop randomly during the campaign—it is exclusive to The King in the Mists pinnacle boss.',
+        'Farm Ritual encounters in Endgame maps and spend Tribute to obtain the boss fragment "An Audience with the King" (or buy the fragment on trade).',
+        'Insert An Audience with the King into your Atlas Map Device to open the Crux of Nothingness encounter.',
+        'Defeat The King in the Mists for a chance to drop Pragmatism (Maji Platemail), which disables standard charm triggers in exchange for Wildwood Empowerment bonuses.',
+      ],
+      pitfallTitle: 'RNG Boss Drop — Trade Is Faster',
+      pitfallNote:
+        'Pragmatism is a rare drop from The King in the Mists and may take multiple "An Audience with the King" runs. For non-SSF players, checking the trade market is usually more cost-effective.',
+      faqs: [
+        {
+          q: 'Where does Pragmatism drop in PoE 2?',
+          a: 'Exclusively from The King in the Mists pinnacle boss at the Crux of Nothingness, accessed via the Ritual boss fragment "An Audience with the King".',
+        },
+        {
+          q: 'Can you chance or world-drop Pragmatism in PoE 2?',
+          a: 'No. Pragmatism is a boss-restricted unique drop from The King in the Mists (or acquired from other players via trade).',
+        },
+      ],
+      searchKeywords: ['pragmatism poe2', 'poe 2 pragmatism', 'maji platemail', 'king in the mists', 'crux of nothingness', 'audience with the king', 'wildwood empowerment'],
+    },
+    ko: {
+      title: 'PoE 2 실용주의(Pragmatism) 얻는 법 — 안개 속의 왕 보스 전용 고유 갑옷',
+      shortTitle: 'Pragmatism (고유 갑옷)',
+      metaDescription:
+        '패스 오브 엑자일 2 1.0 고유 갑옷 Pragmatism(Maji Platemail) 획득처. 월드 드롭이 아니며 의식(Ritual) 파편 "An Audience with the King"으로 입장하는 안개 속의 왕 전용 드롭입니다.',
+      zone: '엔드게임 — Crux of Nothingness (안개 속의 왕)',
+      typeLabel: '보스 전용 고유 갑옷',
+      permanentBuffText: '아니오 (엔드게임 보스 고유)',
+      reward: 'Pragmatism 고유 Maji Platemail 갑옷',
+      tldr: 'Pragmatism(Maji Platemail)은 캠페인이나 일반 월드 드롭이 아니라, 엔드게임 피너클 보스 "안개 속의 왕(The King in the Mists / Crux of Nothingness)" 전용 드롭 고유 갑옷입니다. 의식(Ritual)에서 "An Audience with the King" 조각을 얻어 도전하거나 거래소에서 구매하세요.',
+      steps: [
+        '핵심 확인: Pragmatism은 퀘스트 보상이나 일반 필드 드롭이 아닌 보스 전용 고유 아이템입니다.',
+        '엔드게임 지도에서 의식(Ritual)을 파밍해 보스 입장 조각인 "An Audience with the King"을 확보(또는 거래소 구매)합니다.',
+        '지도 장치에 조각을 넣어 Crux of Nothingness(안개 속의 왕) 보스전을 엽니다.',
+        '안개 속의 왕을 처치해 확률 드롭으로 Pragmatism(일반 부적 발동을 비활성화하고 Wildwood Empowerment 보너스로 전환)을 획득합니다.',
+      ],
+      pitfallTitle: '확률 드롭 — 비-SSF는 거래소 권장',
+      pitfallNote:
+        '보스 처치 시 확정 드롭이 아니므로 여러 번 입장 조각이 필요할 수 있습니다. 일반 리그라면 입장권 가격과 완성품 시세를 비교해 거래소 구매를 고려하세요.',
+      faqs: [
+        {
+          q: 'Pragmatism 갑옷은 어디서 드롭되나요?',
+          a: '엔드게임 피너클 보스 안개 속의 왕(The King in the Mists, Crux of Nothingness) 전용 드롭입니다.',
+        },
+        {
+          q: '안개 속의 왕 보스전 입장권은 어떻게 구하나요?',
+          a: '엔드게임 의식(Ritual) 보상 창에서 공물(Tribute)로 "An Audience with the King" 조각을 구매하거나 거래소에서 구할 수 있습니다.',
+        },
+      ],
+      searchKeywords: ['pragmatism', 'maji platemail', '안개 속의 왕', 'king in the mists', 'crux of nothingness', 'audience with the king', '고유 갑옷'],
     },
   },
 ];
