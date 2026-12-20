@@ -651,4 +651,224 @@ export const GUIDES_PART_2: GuideEntry[] = [
       searchKeywords: ['peculiar fortunes', 'peculiar treasures', '우상', 'golden idol', 'oswald', '웃잘', '아고랏', '3막'],
     },
   },
+  {
+    slug: 'spirit-quests',
+    actKey: 'act5',
+    actLabelEn: 'Act 1 / 3 / 5',
+    actLabelKo: '1막 / 3막 / 5막',
+    category: 'Unlock',
+    permanentBuff: true,
+    relatedSlugs: ['shark-fin', 'well-of-souls', 'third-ascendancy'],
+    en: {
+      title: 'PoE 2 1.0 All Permanent Spirit Quests (+100 Spirit Guide)',
+      shortTitle: 'All Spirit Quests (+100)',
+      metaDescription:
+        'Complete Path of Exile 2 (1.0) permanent Spirit checklist: Act 1 Freythorn (+30), Act 3 Azak Bog (+30), and Act 5 Blighted Crypt Gemcrust Skull (+40) for 100 total Spirit.',
+      zone: 'Act 1 Freythorn • Act 3 Azak Bog • Act 5 Blighted Crypt',
+      typeLabel: 'Permanent Character Buff (Spirit)',
+      permanentBuffText: 'Yes (+100 Total Permanent Spirit)',
+      reward: '+100 Permanent Spirit (30 + 30 + 40)',
+      tldr: 'In PoE 2 1.0, you earn 100 base permanent Spirit from three campaign bosses: King in the Mists (Act 1 Freythorn, +30), Ignagduk the Bog Witch (Act 3 Azak Bog, +30), and Heart of the Blight (Act 5 Blighted Crypt, +40 Gemcrust Skull). Right-click each dropped skull/relic in your inventory to claim the Spirit.',
+      steps: [
+        'Act 1 — Freythorn (+30 Spirit): Enter via Hunting Grounds, complete the Ritual Altars (Ominous Altars), defeat The King in the Mists, and right-click the dropped skull/item in your inventory.',
+        'Act 3 — The Azak Bog (+30 Spirit): Locate and defeat Ignagduk, the Bog Witch, then right-click the dropped relic/skull in your inventory to absorb +30 Spirit.',
+        'Act 5 — Blighted Crypt (+40 Spirit): Enter the Lv. 58 Blighted Crypt side area, destroy the Heart of the Blight (The Blighted quest), and consume the Gemcrust Skull from your inventory for the final +40 Spirit.',
+        'Verify your total base Spirit reads 100 on your character sheet before scaling further with Sceptres, Solar Amulets, or Soul Cores.',
+      ],
+      pitfallTitle: 'Must Right-Click the Skull Items',
+      pitfallNote:
+        'Permanent Spirit is NOT granted automatically on boss kill. You must manually right-click each dropped skull/relic item in your inventory to absorb the bonus.',
+      faqs: [
+        {
+          q: 'How much permanent Spirit do you get from the PoE 2 1.0 campaign?',
+          a: '100 total permanent Spirit: +30 in Act 1 (Freythorn), +30 in Act 3 (The Azak Bog), and +40 in Act 5 (Blighted Crypt, Gemcrust Skull).',
+        },
+        {
+          q: 'Where do I get the Gemcrust Skull in PoE 2?',
+          a: 'Defeat the Heart of the Blight in the Act 5 Blighted Crypt (Lv. 58) side area and right-click the Gemcrust Skull to gain +40 permanent Spirit.',
+        },
+        {
+          q: 'Why did my Spirit not increase after killing King in the Mists or Ignagduk?',
+          a: 'Check your inventory for the dropped skull/quest item and right-click it to manually consume the permanent Spirit bonus.',
+        },
+      ],
+      searchKeywords: ['poe2 1.0 spirit quests', 'spirit quest', 'permanent spirit', 'gemcrust skull', 'gembloom skull', 'freythorn', 'azak bog', 'blighted crypt', 'king in the mists', 'ignagduk'],
+    },
+    ko: {
+      title: 'PoE 2 1.0 영구 정신력(Spirit) 퀘스트 총정리 (+100 정신력)',
+      shortTitle: '영구 정신력 퀘스트 (+100)',
+      metaDescription:
+        '패스 오브 엑자일 2 1.0 캠페인에서 영구 정신력 100을 모두 얻는 3곳 정리: 1막 프레이쏜(+30), 3막 아작 늪지대(+30), 5막 역병 걸린 지하실 Gemcrust Skull(+40).',
+      zone: '1막 프레이쏜 · 3막 아작 늪지대 · 5막 역병 걸린 지하실',
+      typeLabel: '영구 캐릭터 스탯 (정신력)',
+      permanentBuffText: '예 (총 +100 영구 정신력)',
+      reward: '영구 정신력 +100 (30 + 30 + 40)',
+      tldr: 'PoE 2 1.0에서는 1막 프레이쏜(안개 속의 왕, +30), 3막 아작 늪지대(이그낙둑, +30), 5막 역병 걸린 지하실(Heart of the Blight / Gemcrust Skull, +40) 보스를 잡고 드롭된 아이템을 우클릭해야 총 100의 영구 정신력을 얻습니다.',
+      steps: [
+        '1막 프레이쏜(Freythorn, +30): 사냥터에서 진입해 의식 제단(Ominous Altars)을 완료하고 안개 속의 왕(The King in the Mists)을 처치한 뒤 드롭 아이템을 우클릭합니다.',
+        '3막 아작 늪지대(The Azak Bog, +30): 구역을 탐색해 늪의 마녀 이그낙둑(Ignagduk)을 처치하고 드롭된 유물/해골을 우클릭해 정신력을 흡수합니다.',
+        '5막 역병 걸린 지하실(Blighted Crypt, Lv.58, +40): Heart of the Blight를 파괴해 Gemcrust Skull을 획득한 뒤 인벤토리에서 우클릭합니다.',
+        '세 곳을 모두 완료했다면 캐릭터 창에서 기본 정신력이 100인지 확인합니다.',
+      ],
+      pitfallTitle: '드롭 아이템을 직접 우클릭해야 적용',
+      pitfallNote:
+        '보스를 처치하는 것만으로 정신력이 자동 증가하지 않습니다. 반드시 인벤토리에 들어온 해골/유물 아이템을 우클릭해 사용해야 영구 보너스가 적용됩니다.',
+      faqs: [
+        {
+          q: 'PoE 2 1.0 캠페인에서 얻을 수 있는 영구 정신력은 총 얼마인가요?',
+          a: '총 100입니다. 1막(+30), 3막(+30), 5막(+40)에서 각각 획득할 수 있습니다.',
+        },
+        {
+          q: 'Gemcrust Skull은 어디서 얻나요?',
+          a: '5막 역병 걸린 지하실(Blighted Crypt)에서 Heart of the Blight를 처치하면 드롭되며, 우클릭 시 영구 정신력 +40을 줍니다.',
+        },
+      ],
+      searchKeywords: ['정신력 퀘스트', '영구 정신력', 'spirit quest', '프레이쏜', '아작 늪지대', 'blighted crypt', 'gemcrust skull', '안개 속의 왕', '이그낙둑'],
+    },
+  },
+  {
+    slug: 'statue-puzzle',
+    actKey: 'act5',
+    actLabelEn: 'Act 5',
+    actLabelKo: '5막 (Act 5)',
+    category: 'Side Objective',
+    permanentBuff: false,
+    relatedSlugs: ['ornate-display', 'ornate-reserves', 'the-rat-eater'],
+    en: {
+      title: 'PoE 2 Statue Puzzle Solution — Eternal Pantheon Ring of Statues',
+      shortTitle: 'Statue Puzzle (Pantheon)',
+      metaDescription:
+        'How to solve the Act 5 Eternal Pantheon Ring of Statues puzzle in Path of Exile 2 1.0. Raise all 8 amber staffs using the 1-3-4-6-7 clockwise sequence for Unique jewelry.',
+      zone: 'Act 5 — Eternal Pantheon (Central Pavilion)',
+      typeLabel: 'Optional Puzzle (Unique Reward)',
+      permanentBuffText: 'No (One-time Unique Jewelry)',
+      reward: 'Unique Jewelry (Belt / Ring) from central sarcophagus',
+      tldr: 'In Act 5 Eternal Pantheon, click statues in the 8-statue ring so all 8 raise glowing amber staffs. Each click flips the statue plus its left and right neighbors. If 3 down statues are in a row, click the middle one; otherwise pick any down statue as #1 and click 1, 3, 4, 6, 7 clockwise to solve.',
+      steps: [
+        'Find the circular pavilion near the center of Act 5 — Eternal Pantheon (roughly northwest of the waypoint).',
+        'Goal: Make all 8 statues raise their staffs upward with an amber glow. Clicking one flips itself plus both immediate neighbors (#8 and #1 wrap around).',
+        'Shortcut: If you see 3 lowered statues in a row, click the middle one once to raise all three.',
+        'Universal rule: Designate any remaining lowered statue as #1 and click clockwise in the sequence 1, 3, 4, 6, 7 (skip 2, 5, and 8) to flip only #1 without breaking the rest.',
+        'Once all 8 staffs glow upward, open the unlocked central sarcophagus/chest to claim your Unique jewelry reward.',
+      ],
+      pitfallTitle: 'One-Time Campaign Reward',
+      pitfallNote:
+        'The Ring of Statues chest only grants Unique jewelry once per campaign character. Resetting the zone will not yield extra Uniques.',
+      faqs: [
+        {
+          q: 'What is the easiest solution to the PoE 2 Pantheon statue puzzle?',
+          a: 'Each click toggles 3 adjacent statues. Pick any single lowered statue as #1 and click clockwise in order: 1, 3, 4, 6, 7 to flip that single statue cleanly. Repeat if needed.',
+        },
+        {
+          q: 'What is the reward for the Eternal Pantheon statue puzzle?',
+          a: 'The sealed central sarcophagus unlocks and drops Unique jewelry (such as a Unique ring or belt). It gives no permanent passive points.',
+        },
+      ],
+      searchKeywords: ['poe2 statue puzzle', 'poe 2 puzzle', 'pantheon puzzle', 'eternal pantheon', 'ring of statues', 'virtuous statues', 'act 5'],
+    },
+    ko: {
+      title: 'PoE 2 석상 퍼즐(Statue Puzzle) 정답 — 5막 영원의 판테온',
+      shortTitle: '석상 퍼즐 (영원의 판테온)',
+      metaDescription:
+        '패스 오브 엑자일 2 5막 영원의 판테온(Eternal Pantheon) 원형 석상 퍼즐 해법. 시계 방향 1-3-4-6-7 공식으로 8개 석상을 모두 올려 고유 장신구 보상을 받으세요.',
+      zone: '5막 — 영원의 판테온 (Eternal Pantheon, 중앙 정자)',
+      typeLabel: '선택형 퍼즐 (고유 장신구 보상)',
+      permanentBuffText: '아니오 (1회성 고유 보상)',
+      reward: '중앙 석관에서 고유 장신구(반지/허리띠) 드롭',
+      tldr: '5막 영원의 판테온 중앙 원형 구역의 8개 석상 지팡이를 모두 위로(호박색 빛) 올리면 됩니다. 하나를 누르면 양옆 석상도 함께 반전됩니다. 내려간 석상이 3개 연속이면 가운데를 클릭하고, 남은 내려간 석상을 1번으로 잡아 시계 방향으로 1, 3, 4, 6, 7번을 순서대로 클릭하면 깔끔하게 풀립니다.',
+      steps: [
+        '5막 영원의 판테온(Eternal Pantheon) 웨이포인트에서 북서쪽 중앙 원형 정자를 찾습니다.',
+        '목표는 8개 석상의 지팡이를 모두 위로 올려 호박색 빛이 나게 하는 것입니다. 석상을 클릭하면 자신과 양옆 2개가 동시에 바뀝니다 (8번과 1번도 서로 인접).',
+        '빠른 풀이: 내려간 석상이 3개 연속으로 붙어 있다면 가운데 석상만 한 번 클릭해 3개를 동시에 올립니다.',
+        '만능 공식: 남은 내려간 석상 하나를 1번으로 정하고 시계 방향으로 1, 3, 4, 6, 7번을 클릭합니다 (2, 5, 8번 건너뛰기). 다른 석상을 망가뜨리지 않고 1번만 반전됩니다.',
+        '8개 모두 올라가면 중앙 석관이 열리며 고유 장신구 보상을 획득할 수 있습니다.',
+      ],
+      pitfallTitle: '캐릭터당 1회성 보상',
+      pitfallNote:
+        '석상 퍼즐 보상은 캐릭터당 1회만 제공됩니다. 구역을 초기화해도 추가 고유 장신구는 나오지 않습니다.',
+      faqs: [
+        {
+          q: '영원의 판테온 석상 퍼즐을 한 번에 푸는 공식이 있나요?',
+          a: '내려간 석상 하나를 1번으로 잡고 시계 방향으로 1, 3, 4, 6, 7번만 클릭하면 나머지 상태는 그대로 둔 채 해당 석상만 바뀝니다.',
+        },
+        {
+          q: '석상 퍼즐을 풀면 영구 스탯이나 스킬 포인트를 주나요?',
+          a: '아니오. 중앙 석관이 열리며 고유 장신구(반지/허리띠 등)를 드롭하는 1회성 보상입니다.',
+        },
+      ],
+      searchKeywords: ['석상 퍼즐', 'statue puzzle', '판테온 퍼즐', '영원의 판테온', 'eternal pantheon', '5막'],
+    },
+  },
+  {
+    slug: 'golden-emblem',
+    actKey: 'act3',
+    actLabelEn: 'Act 3',
+    actLabelKo: '3막 (Act 3)',
+    category: 'Side Objective',
+    permanentBuff: false,
+    skipSafe: true,
+    relatedSlugs: ['peculiar-fortunes', 'ancient-beacons', 'gnawing-alcove'],
+    en: {
+      title: 'Golden Emblem PoE 2 — Where to Use & Sell (Act 3)',
+      shortTitle: 'Golden Emblem (Gold)',
+      metaDescription:
+        "What to do with the Golden Emblem quest item in Path of Exile 2 Act 3 Jiquani's Sanctum. Sell it to Oswald in Ziggurat Encampment for ~6,000 Gold—no permanent buff.",
+      zone: "Act 3 — Jiquani's Sanctum (Oathwatch, Royal Colossus)",
+      typeLabel: 'Optional Quest Treasure (Gold)',
+      permanentBuffText: 'No (Vendor for Gold)',
+      reward: '~6,000 Gold (sell to Oswald)',
+      tldr: "The Golden Emblem drops from the optional boss Oathwatch, Royal Colossus in Act 3 Jiquani's Sanctum (near the Medium Soul Core Corruption Altar). Despite being labeled a quest item, it grants NO permanent stats—simply sell it to Oswald in the Ziggurat Encampment for roughly 6,000 Gold.",
+      steps: [
+        "In Act 3 — Jiquani's Sanctum, power the Corruption Altar using a Medium Soul Core.",
+        'Defeat the optional boss Oathwatch, Royal Colossus to loot the Golden Emblem quest item.',
+        'Return to the Act 3 town (Ziggurat Encampment) and open Oswald’s vendor/trade window.',
+        'Sell the Golden Emblem directly to Oswald to receive around 6,000 Gold for gambling or respecs.',
+      ],
+      pitfallTitle: 'Not for Story Progression',
+      pitfallNote:
+        'Just like the Act 3 Idols from Peculiar Fortunes, the Golden Emblem does NOT unlock passives, Spirit, or any secret door—safe to skip on speedruns or cash in for Gold.',
+      faqs: [
+        {
+          q: 'Where do I turn in the Golden Emblem in PoE 2?',
+          a: 'Sell it directly to Oswald in the Ziggurat Encampment (Act 3 town) for around 6,000 Gold.',
+        },
+        {
+          q: 'Does Golden Emblem give a permanent buff or passive point?',
+          a: 'No. It only converts into Gold when sold to Oswald.',
+        },
+      ],
+      searchKeywords: ['golden emblem poe2', 'poe2 golden emblem', 'jiquani sanctum', 'oathwatch royal colossus', 'oswald', 'act 3'],
+    },
+    ko: {
+      title: 'PoE 2 황금 문장 (Golden Emblem) 사용처 & 판매처 — 3막',
+      shortTitle: '황금 문장 (Golden Emblem)',
+      metaDescription:
+        '패스 오브 엑자일 2 3막 지콰니의 성소(Jiquani\'s Sanctum)에서 얻는 황금 문장(Golden Emblem) 용도. 영구 보상은 없으며 오스왈드에게 판매해 약 6,000 골드를 받으세요.',
+      zone: '3막 — 지콰니의 성소 (Jiquani\'s Sanctum)',
+      typeLabel: '선택형 퀘스트 보물 (골드)',
+      permanentBuffText: '아니오 (상점 골드 판매)',
+      reward: '약 6,000 골드 (오스왈드 판매)',
+      tldr: '황금 문장(Golden Emblem)은 3막 지콰니의 성소에서 중형 영혼 코어로 타락 제단을 가동해 선택 보스 Oathwatch, Royal Colossus를 처치하면 떨어집니다. 퀘스트 아이템 표시가 있지만 영구 보상은 없으며, 지구라트 야영지의 오스왈드에게 팔아 약 6,000 골드로 바꾸면 됩니다.',
+      steps: [
+        '3막 지콰니의 성소(Jiquani\'s Sanctum)에서 중형 영혼 코어로 타락의 제단(Corruption Altar)을 활성화합니다.',
+        '등장하는 선택형 보스 Oathwatch, Royal Colossus를 처치해 황금 문장(Golden Emblem)을 줍습니다.',
+        '지구라트 야영지(Ziggurat Encampment)로 돌아가 오스왈드(Oswald)에게 말을 겁니다.',
+        '상점 판매 창으로 황금 문장을 넘기면 약 6,000 골드를 획득할 수 있습니다.',
+      ],
+      pitfallTitle: '영구 보상 없음 — 스킵 가능',
+      pitfallNote:
+        'Peculiar Fortunes의 우상들과 마찬가지로 패시브 포인트나 영구 스탯을 주지 않습니다. 골드가 필요할 때만 챙겨서 오스왈드에게 파세요.',
+      faqs: [
+        {
+          q: '황금 문장(Golden Emblem)은 어디에 반납하나요?',
+          a: '3막 마을 지구라트 야영지의 오스왈드(Oswald)에게 상점 판매하면 약 6,000 골드로 바뀝니다.',
+        },
+        {
+          q: '황금 문장을 쓰면 영구 스탯이나 비밀 문이 열리나요?',
+          a: '아니오, 단순 골드 교환용 보물 아이템입니다.',
+        },
+      ],
+      searchKeywords: ['황금 문장', 'golden emblem', '지콰니의 성소', '오스왈드', 'oswald', '3막'],
+    },
+  },
 ];

@@ -3,7 +3,7 @@ import { GUIDES } from '../data/guides';
 
 export const GET: APIRoute = ({ site }) => {
   const base = (site?.toString() || 'https://poe2quests.github.io').replace(/\/$/, '');
-  const lastmod = '2026-12-19';
+  const lastmod = '2026-12-20';
 
   const pairs = [
     { en: `${base}/`, ko: `${base}/kr/`, priority: '1.0' },
