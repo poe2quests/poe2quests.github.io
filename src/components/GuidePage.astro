@@ -186,7 +186,7 @@ const jsonLd = [
     {guide.slug === 'shark-fin' && (
       <DecisionTools client:load lang={lang} mode="shark-fin" />
     )}
-    {guide.slug === 'third-ascendancy' && (
+    {(guide.slug === 'third-ascendancy' || guide.slug === 'ascendancy-points') && (
       <DecisionTools client:load lang={lang} mode="ascendancy" />
     )}
 

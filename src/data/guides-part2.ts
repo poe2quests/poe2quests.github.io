@@ -110,7 +110,7 @@ export const GUIDES_PART_2: GuideEntry[] = [
           a: 'Reach character Lv. 10 or higher so Sanctuary Sword appears in Finn’s Act 1 Clearfell gamble pool.',
         },
       ],
-      searchKeywords: ['greentusk', 'sanctuary sword', 'finn', 'clearfell', 'gamble', 'beira', 'engage', 'eviscerate'],
+      searchKeywords: ['greentusk', 'green tusk', 'green tusk poe2', 'sanctuary sword', 'finn', 'clearfell', 'gamble', 'beira', 'engage', 'eviscerate'],
     },
     ko: {
       title: 'PoE 2 초록엄니 (Greentusk) 얻는 법 — 핀 도박 파밍 & 1막 클리어펠',
@@ -373,7 +373,7 @@ export const GUIDES_PART_2: GuideEntry[] = [
       title: 'Path of Exile 2: How to UNLOCK The Well of Souls (Full Guide)',
       channel: 'DOKH0',
     },
-    relatedSlugs: ['forged-in-blood', 'third-ascendancy'],
+    relatedSlugs: ['forged-in-blood', 'genesis-tree', 'third-ascendancy'],
     en: {
       title: 'Well of Souls PoE 2 — Waypoint & Abyss Reveal Guide',
       shortTitle: 'Well of Souls',
@@ -443,7 +443,7 @@ export const GUIDES_PART_2: GuideEntry[] = [
       title: '[POE 2] Guide to getting your 3rd Ascension | Floor 1-3 Guide | Trial of Sekhemas',
       channel: 'Sheepishly',
     },
-    relatedSlugs: ['ancient-beacons', 'well-of-souls'],
+    relatedSlugs: ['ascendancy-points', 'ancient-beacons', 'well-of-souls'],
     en: {
       title: 'PoE 2 Third Ascendancy — Points 5 & 6 (Sekhemas / Chaos)',
       shortTitle: '3rd Ascendancy (Points 5–6)',
@@ -1095,7 +1095,7 @@ export const GUIDES_PART_2: GuideEntry[] = [
     actLabelKo: '4막 + 엔드게임',
     category: 'Unlock',
     permanentBuff: true,
-    relatedSlugs: ['shark-fin', 'well-of-souls', 'third-ascendancy'],
+    relatedSlugs: ['atlas-tree', 'mageblood', 'shark-fin'],
     en: {
       title: 'PoE 2 1.0 Hideouts Unlock Guide — Free Campaign & Atlas Locations',
       shortTitle: 'All Free Hideouts Unlock',
@@ -1166,7 +1166,7 @@ export const GUIDES_PART_2: GuideEntry[] = [
     actLabelKo: '엔드게임 보스',
     category: 'Unique Item',
     permanentBuff: false,
-    relatedSlugs: ['spirit-quests', 'greentusk', 'fierce-greathelm'],
+    relatedSlugs: ['pale-sovereign', 'makoto', 'greentusk'],
     en: {
       title: 'Pragmatism PoE 2 — How to Get Maji Platemail Unique Armour',
       shortTitle: 'Pragmatism (Unique Armour)',

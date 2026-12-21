@@ -1,10 +1,11 @@
 import { GUIDES_PART_1 } from './guides-part1';
 import { GUIDES_PART_2 } from './guides-part2';
+import { GUIDES_PART_3 } from './guides-part3';
 import type { GuideEntry } from './types';
 
 export type { GuideCategory, GuideEntry, GuideFAQ, GuideLocalizedContent, GuideVideo, Lang } from './types';
 
-export const GUIDES: GuideEntry[] = [...GUIDES_PART_1, ...GUIDES_PART_2];
+export const GUIDES: GuideEntry[] = [...GUIDES_PART_1, ...GUIDES_PART_2, ...GUIDES_PART_3];
 
 export function getGuideBySlug(slug: string): GuideEntry | undefined {
   return GUIDES.find((g) => g.slug === slug);
