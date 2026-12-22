@@ -573,4 +573,217 @@ export const GUIDES_PART_3: GuideEntry[] = [
       searchKeywords: ['헤드헌터', 'headhunter', 'headhunter poe2', 'heavy belt', '기회의 오브', 'orb of chance', '의식', 'ritual'],
     },
   },
+  {
+    slug: 'bloodmark',
+    actKey: 'endgame',
+    actLabelEn: 'Endgame Crafting',
+    actLabelKo: '엔드게임 제작 기믹',
+    category: 'Unlock',
+    permanentBuff: false,
+    relatedSlugs: ['forged-in-blood', 'well-of-souls', 'genesis-tree'],
+    en: {
+      title: 'Bloodmark PoE 2 — Bloodvials & Bloodforged Modifiers Guide',
+      shortTitle: 'Bloodmark (Bloodforged Craft)',
+      metaDescription:
+        'How Bloodmarks work in Path of Exile 2 1.0: apply endgame boss Bloodvials (Komaki, Sevira) to convert a suffix into a Bloodmark, then Reforge for exclusive Bloodforged modifiers.',
+      zone: 'Endgame Crafting — Reforging Bench (Boss Bloodvials)',
+      typeLabel: '1.0 Endgame Crafting Mechanic',
+      permanentBuffText: 'No (Item Crafting System)',
+      reward: 'Exclusive Bloodforged Modifiers (1 Bloodmark per item)',
+      tldr: 'Bloodmarks are a PoE 2 1.0 endgame crafting mechanic similar to Forgemarks. Apply a boss-dropped Bloodvial (such as Bloodvial of Komaki or Bloodvial of Sevira) to a non-unique item to turn one suffix into a Bloodmark, then Reforge it to roll an exclusive Bloodforged Modifier (max 1 Bloodmark per item).',
+      steps: [
+        'Unlock the Reforging Bench first (via Varric’s Act 1 Forged in Blood questline) and progress to Endgame bosses to acquire Bloodvials (e.g., Bloodvial of Komaki, Bloodvial of Sevira).',
+        'Apply a Bloodvial onto a non-unique piece of gear (weapon, armour, or accessory) to convert one existing suffix into a Bloodmark.',
+        'Reforge the item to transform the Bloodmark into an exclusive Bloodforged Modifier—these grant build-defining triggered effects, granted skills, or elemental/ailment conversions unavailable in standard crafting pools.',
+        'Plan your suffixes before slamming: because each item can only hold a SINGLE Bloodmark at a time, prepare your base mods carefully before committing expensive Bloodvials.',
+      ],
+      pitfallTitle: 'Limit: One Bloodmark Per Item & Non-Unique Only',
+      pitfallNote:
+        'Bloodvials only work on non-unique equipment and overwrite a suffix into a single Bloodmark slot. Check the Bloodforged modifier pool for your specific item slot (weapon vs armour vs jewelry) before reforging.',
+      faqs: [
+        {
+          q: 'How do you get Bloodmarks in PoE 2 1.0?',
+          a: 'Use endgame boss-dropped Bloodvials (like Bloodvial of Komaki or Bloodvial of Sevira) on a non-unique item to convert a suffix into a Bloodmark, then Reforge it into a Bloodforged Modifier.',
+        },
+        {
+          q: 'Can an item have multiple Bloodmarks in PoE 2?',
+          a: 'No. An item can only have a single Bloodmark at a time.',
+        },
+      ],
+      searchKeywords: ['bloodmark', 'bloodmark poe2', 'bloodforged', 'bloodvial', 'bloodvial of komaki', 'bloodvial of sevira', 'reforging bench', 'forgemark'],
+    },
+    ko: {
+      title: 'PoE 2 블러드마크 (Bloodmark) 제작법 — 블러드바이얼 & Bloodforged 옵션',
+      shortTitle: '블러드마크 (Bloodforged 제작)',
+      metaDescription:
+        '패스 오브 엑자일 2 1.0 신규 엔드게임 제작 시스템 블러드마크(Bloodmark) 정리: 코마키·세비라 Bloodvial로 접미사를 변환해 재련(Reforge)으로 전용 Bloodforged 옵션을 띄우는 방법.',
+      zone: '엔드게임 제작 — 제련 작업대 (보스 드롭 Bloodvials)',
+      typeLabel: '1.0 엔드게임 제작 메커니즘',
+      permanentBuffText: '아니오 (장비 제작 시스템)',
+      reward: '전용 Bloodforged 옵션 부여 (장비당 블러드마크 1개 제한)',
+      tldr: '블러드마크(Bloodmark)는 포지마크(Forgemark)와 유사한 PoE 2 1.0 엔드게임 제작 시스템입니다. 엔드게임 보스 재료인 Bloodvial(예: Komaki, Sevira)을 일반/희귀 장비에 발라 접미사 하나를 블러드마크로 바꾼 뒤, 재련(Reforge)을 통해 일반 제작 풀에 없는 전용 Bloodforged 옵션을 얻습니다.',
+      steps: [
+        '먼저 1막 Varric의 Forged in Blood 퀘스트로 제련 작업대(Reforging Bench)를 해금하고, 엔드게임 보스전에서 Bloodvial(Bloodvial of Komaki, Bloodvial of Sevira 등)을 확보합니다.',
+        '고유 아이템이 아닌 장비(무기·방어구·장신구)에 Bloodvial을 사용해 접미사(Suffix) 1줄을 블러드마크로 변환합니다.',
+        '해당 장비를 재련(Reforge)하면 블러드마크가 전용 Bloodforged 옵션(특수 발동 스킬, 조건부 트리거, 속성/상태이상 메커니즘 변경 등)으로 바뀝니다.',
+        '장비 하나당 블러드마크는 최대 1개만 유지되므로, 비싼 Bloodvial을 쓰기 전에 원하는 부위와 나머지 옵션을 먼저 세팅해 두세요.',
+      ],
+      pitfallTitle: '장비당 1개 제한 & 비고유 아이템 전용',
+      pitfallNote:
+        '고유 장비에는 사용할 수 없으며 접미사 1줄을 블러드마크로 덮어씌웁니다. 무기·방어구·장신구 부위별로 나오는 Bloodforged 옵션 풀이 다르니 재련 전 반드시 확인하세요.',
+      faqs: [
+        {
+          q: 'PoE 2 블러드마크는 어떻게 부여하나요?',
+          a: '엔드게임 보스가 드롭하는 Bloodvial을 비고유 장비에 사용하면 접미사 1개가 블러드마크로 바뀌며, 이를 재련(Reforge)해 Bloodforged 옵션으로 전환합니다.',
+        },
+        {
+          q: '한 장비에 블러드마크를 여러 개 붙일 수 있나요?',
+          a: '아니오. 아이템 하나당 블러드마크는 최대 1개만 가질 수 있습니다.',
+        },
+      ],
+      searchKeywords: ['블러드마크', 'bloodmark', 'bloodforged', 'bloodvial', '코마키', '세비라', '제련 작업대', 'forgemark'],
+    },
+  },
+  {
+    slug: 'vaal-ruins',
+    actKey: 'endgame',
+    actLabelEn: 'Act 3 → Endgame',
+    actLabelKo: '3막 → 엔드게임 바알 사원',
+    category: 'Unlock',
+    permanentBuff: true,
+    relatedSlugs: ['ancient-beacons', 'atlas-tree', 'genesis-tree'],
+    en: {
+      title: 'Vaal Ruins PoE 2 — Temple Console 9x9 Grid & Atziri Guide',
+      shortTitle: 'Vaal Ruins (Temple Console)',
+      metaDescription:
+        'How to enter Vaal Ruins in PoE 2 1.0, use the 9x9 Temple Console grid with Room Cards & Medallions, avoid destabilization wiping rooms, and reach Atziri, Queen of the Vaal.',
+      zone: 'Act 3 / Endgame Atlas (Ziggurat Encampment Hub)',
+      typeLabel: 'Temple-Building Mechanic & Pinnacle Boss Path',
+      permanentBuffText: 'Yes (Unlocks Vaal Temple & Atziri Progression)',
+      reward: 'Tier 3 Temple Rooms & Atziri, Queen of the Vaal encounter',
+      tldr: 'Charge 6 Ancient Beacons to open the portal to the Vaal Ruins (and access its Endgame hub near the Ziggurat Encampment). Inside, use the 9×9 Temple Console with Room Cards and Temple Medallions to link paths toward Tier 3 reward rooms and Atziri, Queen of the Vaal—while watching destabilization so rooms are not overwritten.',
+      steps: [
+        'Open the Portal: Kill corrupted packs around 6 Ancient Beacons to energize them and open the portal into the Vaal Ruins (see our Ancient Beacons guide for all 12 campaign/Interlude beacons).',
+        'Access the Temple Console: In Endgame, use the Ziggurat Encampment Atlas hub to launch your 9×9 Vaal Temple board.',
+        'Build Connected Paths: Spend Room Cards and Temple Medallions to place, link, and upgrade connected rooms across the 9×9 grid toward Tier 3 reward nodes.',
+        'Manage Destabilization & Reach Atziri: Avoid leaving disconnected or unstable layouts that let destabilization eat your valuable rooms, and connect a clean path to Atziri’s Lair to fight Atziri, Queen of the Vaal.',
+      ],
+      pitfallTitle: 'Watch Out for Destabilization Wiping Rooms',
+      pitfallNote:
+        'Poorly connected 9×9 layouts can trigger destabilization that overwrites or "eats" rooms you already upgraded. Prioritize keeping a continuous path to your target Tier 3 rooms and Atziri’s Lair before branching out.',
+      faqs: [
+        {
+          q: 'How do you open the Vaal Ruins in PoE 2?',
+          a: 'Defeat the monsters around 6 Ancient Beacons to energize them and spawn the portal to the Vaal Ruins. In Endgame, the hub sits near the Ziggurat Encampment on your Atlas.',
+        },
+        {
+          q: 'What is the goal of the 9x9 Temple Console inside Vaal Ruins?',
+          a: 'Connect Room Cards and Temple Medallions to upgrade rooms to Tier 3 and build a path to fight Atziri, Queen of the Vaal for high-value uniques and currency.',
+        },
+      ],
+      searchKeywords: ['vaal ruins', 'vaal ruins poe2', 'vaal temple', 'temple console', 'atziri', 'room cards', 'temple medallions', 'ziggurat encampment', 'destabilization'],
+    },
+    ko: {
+      title: 'PoE 2 바알 유적 (Vaal Ruins) 진입 & 9×9 신전 콘솔·아지리 공략',
+      shortTitle: '바알 유적 (신전 콘솔)',
+      metaDescription:
+        '패스 오브 엑자일 2 1.0 바알 유적(Vaal Ruins) 포탈 여는 법과 내부 9×9 신전 콘솔(Temple Console) 배치 팁. 불안정화(Destabilization) 방지 및 아지리(Atziri) 진입 가이드.',
+      zone: '3막 / 엔드게임 아틀라스 (Ziggurat Encampment 인근 허브)',
+      typeLabel: '신전 건설 콘텐츠 & 아지리 보스 루트',
+      permanentBuffText: '예 (바알 신전 및 아지리 진행 루트 해금)',
+      reward: '3티어 신전 보상 방 & 아지리(Atziri, Queen of the Vaal) 조우',
+      tldr: '고대 봉화 6개를 충전하면 바알 유적(Vaal Ruins) 포탈이 열리며, 엔드게임에서는 Ziggurat Encampment 인근 허브에서 진행합니다. 내부의 9×9 신전 콘솔(Temple Console)에 방 카드와 메달리온을 배치해 경로를 연결하고 불안정화를 피하면서 3티어 보상 방과 아지리의 소굴로 향하세요.',
+      steps: [
+        '포탈 개방: 지역 내 고대 봉화 6개 주변 몬스터를 처치해 에너지를 채우면 바알 유적 포탈이 열립니다 (캠페인 12개 전체는 고대 봉화 공략 참고).',
+        '엔드게임 허브: 맵핑 단계에서는 아틀라스 Ziggurat Encampment 주변 허브를 통해 9×9 신전 보드에 접근합니다.',
+        '9×9 콘솔 연결: 방 카드(Room Cards)와 신전 메달리온(Temple Medallions)을 사용해 방을 배치·연결·업그레이드하며 3티어 보상 루트를 만듭니다.',
+        '아지리 진입: 불안정화(Destabilization)로 공들인 방이 덮어씌워지지 않도록 경로를 관리하고, 아지리의 소굴까지 길을 이어 Atziri, Queen of the Vaal을 처치합니다.',
+      ],
+      pitfallTitle: '불안정화(Destabilization)로 방 소실 주의',
+      pitfallNote:
+        '경로 설계가 끊기거나 불안정화가 쌓이면 이미 업그레이드한 방이 다른 방에 먹혀 사라질 수 있습니다. 욕심내어 가지치기하기 전에 목표 3티어 방과 아지리 소굴로 이어지는 핵심 동선부터 고정하세요.',
+      faqs: [
+        {
+          q: '바알 유적(Vaal Ruins)은 어떻게 들어가나요?',
+          a: '고대 봉화 6개 주변 몬스터를 잡아 충전하면 바알 유적 포탈이 열립니다. 엔드게임에서는 아틀라스의 Ziggurat Encampment 부근 허브에서 반복 진행할 수 있습니다.',
+        },
+        {
+          q: '9×9 신전 콘솔의 최종 목표는 무엇인가요?',
+          a: '방을 연결해 3티어 보상을 챙기고, 아지리의 소굴 문을 열어 Atziri, Queen of the Vaal에게 도전하는 것입니다.',
+        },
+      ],
+      searchKeywords: ['바알 유적', 'vaal ruins', '신전 콘솔', 'temple console', '아지리', 'atziri', '방 카드', '메달리온', '불안정화'],
+    },
+  },
+  {
+    slug: 'the-beast',
+    actKey: 'act6',
+    actLabelEn: 'Act 6 Finale',
+    actLabelKo: '6막 최종 보스',
+    category: 'Side Objective',
+    permanentBuff: true,
+    relatedSlugs: ['discarded-prototype', 'atlas-tree', 'ascendancy-points'],
+    en: {
+      title: 'The Beast PoE 2 — Act 6 Final Boss Phases, Tips & Rewards',
+      shortTitle: 'The Beast (Act 6 Final Boss)',
+      metaDescription:
+        'How to beat The Beast in Path of Exile 2 Act 6 (Nexus of Nightmare, The Edge of Oblivion). Quick 3-phase breakdown, elemental resistance tips, and Atlas unlock reward.',
+      zone: 'Act 6 — Nexus of Nightmare (via Domain of the Beast)',
+      typeLabel: 'Act 6 Final Boss (Campaign Finale)',
+      permanentBuffText: 'Yes (Weapon Set Passive Points + Atlas Unlock)',
+      reward: 'Permanent Weapon Set Passive Points + Endgame Atlas Access',
+      tldr: 'The Beast is the 3-phase final boss of the PoE 2 campaign in Act 6 (Nexus of Nightmare, quest "The Edge of Oblivion"). Cap your elemental resistances before entering, step across sweeping Phase 1 beams early, hug close/dodge slams in Phase 2, and stay mobile against boiling blood pools in Phase 3 to claim permanent passive points and unlock the Endgame Atlas.',
+      steps: [
+        'Preparation: Cap Fire, Cold, and Lightning resistances before entering Domain of the Beast → Nexus of Nightmare.',
+        'Phase 1 (The Heart & Sweeping Beams): Do NOT try to outrun sweeping laser beams lengthwise—step across the line early into safe gaps, and clear spawned minions quickly.',
+        'Phase 2 (Elemental Escalation & Slams): Dodge Fire/Cold/Lightning beams and bone spikes; when The Beast winds up heavy targeted slams, dodge-roll outward or hug right at its base ("in the pocket") to avoid overlapping AoE hits.',
+        'Phase 3 (Final Form): Keep moving to avoid fast tentacle strikes, boiling blood pools, and projectile rings; punish stun/vulnerability windows to finish the fight and unlock the Endgame Atlas.',
+      ],
+      pitfallTitle: 'Do Not Outrun Phase 1 Beams Lengthwise',
+      pitfallNote:
+        'Most Act 6 wipes happen in Phase 1 from running along the sweeping laser instead of crossing into the gap early, or entering Phase 2 with uncapped elemental resistances.',
+      faqs: [
+        {
+          q: 'Where do you fight The Beast in PoE 2?',
+          a: 'In Act 6 at the Nexus of Nightmare (accessed via Domain of the Beast) at the end of "The Edge of Oblivion" main quest.',
+        },
+        {
+          q: 'What do you get for beating The Beast in PoE 2 Act 6?',
+          a: 'Permanent Weapon Set Passive points plus access to the Endgame Atlas mapping system.',
+        },
+      ],
+      searchKeywords: ['the beast', 'poe2 the beast', 'act 6 final boss', 'nexus of nightmare', 'domain of the beast', 'the edge of oblivion', 'unlock atlas'],
+    },
+    ko: {
+      title: 'PoE 2 더 비스트 (The Beast) 6막 최종 보스 3페이즈 공략 & 보상',
+      shortTitle: '더 비스트 (6막 최종 보스)',
+      metaDescription:
+        '패스 오브 엑자일 2 6막 최종 보스 더 비스트(The Beast / Nexus of Nightmare) 3페이즈 핵심 패턴 파훼법, 원소 저항 준비사항 및 영구 무기 세트 패시브·아틀라스 해금 보상.',
+      zone: '6막 — Nexus of Nightmare (Domain of the Beast 경유)',
+      typeLabel: '6막 최종 보스 (캠페인 피날레)',
+      permanentBuffText: '예 (영구 무기 세트 패시브 포인트 + 아틀라스 해금)',
+      reward: '영구 무기 세트 패시브 포인트 + 엔드게임 아틀라스 개방',
+      tldr: '더 비스트(The Beast)는 6막 최종 지역 Nexus of Nightmare(퀘스트: The Edge of Oblivion)에 등장하는 3페이즈 최종 보스입니다. 입장 전 원소 저항을 최대치로 맞추고, 1페이즈 빔은 옆으로 가로질러 피하며, 처치 시 영구 무기 세트 패시브 포인트와 엔드게임 아틀라스가 해금됩니다.',
+      steps: [
+        '사전 준비: Domain of the Beast → Nexus of Nightmare 입장 전 화염·냉기·번개 저항을 모두 최대치(캡)로 맞춥니다.',
+        '1페이즈 (심장 & 회전 빔): 빔을 따라 길게 도망가지 말고 미리 안전 틈으로 가로질러 넘어가세요. 소환된 잡몹은 바닥 장판과 겹치기 전에 빠르게 정리합니다.',
+        '2페이즈 (원소 공세 & 강타): 화염/냉기/번개 빔과 뼈 가시를 피하며, 보스의 강한 내려찍기는 바깥으로 구르거나 보스 바로 밑("포켓")에 바짝 붙어 중첩 범위를 회피합니다.',
+        '3페이즈 (최종 형태): 빠른 촉수 공격, 끓어오르는 피 웅덩이, 투사체 고리를 피하며 계속 이동하다가 기절/취약 타이밍에 딜을 몰아넣어 마무리합니다.',
+      ],
+      pitfallTitle: '1페이즈 빔은 따라 뛰지 말고 가로질러 회피!',
+      pitfallNote:
+        '6막 보스전에서 가장 많이 죽는 원인은 1페이즈 빔을 따라 뛰다가 맞는 것과, 원소 저항을 덜 맞춘 상태로 2페이즈 원소 패턴을 맞는 것입니다.',
+      faqs: [
+        {
+          q: '더 비스트(The Beast)는 어디서 만나나요?',
+          a: '6막 메인 퀘스트 "The Edge of Oblivion" 마지막에 Domain of the Beast를 거쳐 Nexus of Nightmare에서 상대합니다.',
+        },
+        {
+          q: '더 비스트를 잡으면 어떤 영구 보상을 주나요?',
+          a: '영구 무기 세트 패시브 포인트를 지급하며, 곧바로 엔드게임 아틀라스 맵핑 시스템이 열립니다.',
+        },
+      ],
+      searchKeywords: ['더 비스트', 'the beast', '6막 최종 보스', 'nexus of nightmare', 'domain of the beast', 'the edge of oblivion', '아틀라스 해금'],
+    },
+  },
 ];

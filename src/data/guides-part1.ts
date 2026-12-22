@@ -78,7 +78,7 @@ export const GUIDES_PART_1: GuideEntry[] = [
     actLabelKo: '1막 (Act 1)',
     category: 'Unlock',
     permanentBuff: true,
-    relatedSlugs: ['blood-basin', 'gnawing-alcove', 'ichor-of-isolation'],
+    relatedSlugs: ['blood-basin', 'bloodmark', 'gnawing-alcove', 'ichor-of-isolation'],
     en: {
       title: 'Forged in Blood PoE 2 — Reforging Hammer & Bench Unlock',
       shortTitle: 'Forged in Blood',

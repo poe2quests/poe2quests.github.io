@@ -9,7 +9,7 @@ export const GUIDES_PART_2: GuideEntry[] = [
     category: 'Side Objective',
     permanentBuff: false,
     skipSafe: true,
-    relatedSlugs: ['ancient-beacons', 'third-ascendancy'],
+    relatedSlugs: ['the-beast', 'ancient-beacons', 'third-ascendancy'],
     en: {
       title: 'Discarded Prototype PoE 2 — Rewards & Skip Verdict',
       shortTitle: 'Discarded Prototype',
@@ -297,7 +297,7 @@ export const GUIDES_PART_2: GuideEntry[] = [
       title: 'PoE 2: How to Unlock Vaal Temple in 0.5 (All Ancient Beacons Locations)',
       channel: 'TheBugWarrior',
     },
-    relatedSlugs: ['gnawing-alcove', 'third-ascendancy'],
+    relatedSlugs: ['vaal-ruins', 'gnawing-alcove', 'third-ascendancy'],
     en: {
       title: 'Ancient Beacons PoE 2 — Act 3 Bug & Temple Unlock',
       shortTitle: 'Ancient Beacons (12/12)',
